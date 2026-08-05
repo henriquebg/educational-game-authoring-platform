@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "5.0",
+  "game": {
+    "id": "new-educational-experience",
+    "title": "Nova experiência educacional",
+    "description": "",
+    "version": "1.0.0",
+    "language": "pt-BR",
+    "author": {
+      "name": "Exemplo da prova de conceito"
+    },
+    "domain": "",
+    "audience": ""
+  },
+  "transversalConfiguration": {
+    "interactionProfiles": "Leitura em tela, teclado/mouse e ritmo autônomo.",
+    "accessibility": "Navegação por teclado, linguagem direta e feedback textual.",
+    "udl": "Múltiplas formas de representação, ação e engajamento.",
+    "usability": "Instruções curtas e consistência entre as atividades."
+  },
+  "learningObjectives": [
+    {
+      "id": "objective-new",
+      "statement": "",
+      "verb": "",
+      "knowledgeObject": "",
+      "successCriteria": [
+        {
+          "metric": "accuracy",
+          "operator": ">=",
+          "value": 0.8,
+          "unit": "ratio"
+        }
+      ]
+    }
+  ],
+  "experienceFlow": {
+    "startNodeId": "flow-opening-scene",
+    "nodes": [
+      {
+        "id": "flow-opening-scene",
+        "activityId": "activity-opening-scene",
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    ],
+    "transitions": []
+  },
+  "activities": [
+    {
+      "id": "activity-opening-scene",
+      "kind": "scene",
+      "templateId": "scene",
+      "name": "Cena de abertura",
+      "configuration": {},
+      "interactionUnits": [
+        {
+          "id": "activity-opening-scene-content",
+          "name": "Conteúdo da cena",
+          "type": "scene-content",
+          "content": {
+            "title": "Início da experiência",
+            "body": "Apresente aqui o contexto da experiência.",
+            "mediaUrl": "",
+            "continueLabel": "Começar"
+          },
+          "mechanics": [
+            {
+              "id": "activity-opening-scene-content-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "activity-opening-scene-content-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learningEventDefinitions": [],
+  "evidenceRules": [],
+  "analyticsConfiguration": {
+    "groupBy": [
+      "player",
+      "group",
+      "objective",
+      "activity",
+      "interactionUnit",
+      "flowNode"
+    ],
+    "preserveFullEventLog": true
+  }
+}

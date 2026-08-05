@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plataforma de Autoria de Jogos Educacionais</title>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <style>
+    .home {
+      display: grid;
+      max-width: 1000px;
+      gap: 1rem;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+    .home-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    @media (max-width: 720px) {
+      .home-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main class="home">
+  <header>
+    <span class="badge">Prova de conceito · contrato 5.0</span>
+    <h1>Plataforma Generalista de Autoria de Jogos Educacionais</h1>
+    <p>
+      Jogos e cenas reutilizáveis, fluxo visual ramificado por eventos,
+      evidências de aprendizagem, sessões rastreáveis e analytics de turma.
+    </p>
+  </header>
+
+  <section class="home-grid">
+    <article class="card">
+      <h2>Autoria / EUD</h2>
+      <p>Configure projeto e objetivos, jogos e cenas e um grafo orientado a eventos.</p>
+      <a class="button" href="./authoring.html">Abrir autoria</a>
+    </article>
+    <article class="card">
+      <h2>Runtime Jogável</h2>
+      <p>Execute cenas, caminhos alternativos e quatro templates de gameplay na mesma sessão.</p>
+      <a class="button" href="./runtime.html">Abrir runtime</a>
+    </article>
+    <article class="card">
+      <h2>Analytics</h2>
+      <p>Importe múltiplas sessões, analise a turma e inspecione o traço individual.</p>
+      <a class="button" href="./analytics.html">Abrir analytics</a>
+    </article>
+  </section>
+</main>
+</body>
+</html>

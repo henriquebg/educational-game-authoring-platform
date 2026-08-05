@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Autoria de experiências educacionais ramificadas por eventos."
+  >
+  <title>Autoria — Plataforma de Jogos Educacionais</title>
+  <link rel="stylesheet" href="./vendor/vis-network/vis-network.min.css">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/authoring.css">
+</head>
+<body>
+<header class="app-header">
+  <div>
+    <span class="eyebrow">Prova de conceito · contrato 5.0</span>
+    <h1>Autoria / EUD</h1>
+    <p>Configure a intenção pedagógica, os jogos e cenas e o fluxo orientado a eventos.</p>
+  </div>
+  <nav class="toolbar" aria-label="Navegação principal">
+    <a class="button button--secondary" href="./runtime.html">Runtime</a>
+    <a class="button button--secondary" href="./analytics.html">Analytics</a>
+  </nav>
+</header>
+
+<main class="authoring-workspace">
+  <section class="workspace-bar card" aria-label="Ações da definição">
+    <div>
+      <strong id="workspace-title">Nova experiência educacional</strong>
+      <small id="autosave-status">Rascunho local ativo.</small>
+    </div>
+    <div class="toolbar">
+      <button class="button button--secondary" id="new-game" type="button">
+        Novo
+      </button>
+      <select id="example-select" aria-label="Exemplo para carregar">
+        <option value="software">Engenharia de Software</option>
+        <option value="biology">Biologia celular</option>
+      </select>
+      <button class="button button--secondary" id="load-example" type="button">
+        Carregar exemplo
+      </button>
+      <label class="button button--secondary" for="import-game">
+        Importar JSON
+      </label>
+      <input
+        class="file-input"
+        id="import-game"
+        type="file"
+        accept=".json,application/json"
+      >
+      <button class="button" id="export-game" type="button">
+        Exportar JSON
+      </button>
+    </div>
+  </section>
+
+  <nav class="authoring-tabs" role="tablist" aria-label="Etapas de autoria">
+    <button
+      class="authoring-tab is-active"
+      id="tab-project"
+      type="button"
+      role="tab"
+      aria-selected="true"
+      aria-controls="panel-project"
+      data-tab-target="project"
+    >
+      <span>1</span>
+      Projeto e objetivos
+    </button>
+    <button
+      class="authoring-tab"
+      id="tab-elements"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="panel-elements"
+      data-tab-target="elements"
+    >
+      <span>2</span>
+      Jogos e cenas
+    </button>
+    <button
+      class="authoring-tab"
+      id="tab-flow"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="panel-flow"
+      data-tab-target="flow"
+    >
+      <span>3</span>
+      Fluxo da experiência
+    </button>
+  </nav>
+
+  <section
+    class="tab-panel is-active"
+    id="panel-project"
+    role="tabpanel"
+    aria-labelledby="tab-project"
+    data-tab-panel="project"
+  >
+    <section class="card">
+      <div class="card__header">
+        <div>
+          <span class="badge">Definição do projeto</span>
+          <h2>Identificação e contexto</h2>
+          <p class="helper">
+            Metadados compartilhados entre autoria, runtime e analytics.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid--3">
+        <div class="field field--span-2">
+          <label for="game-title">Título</label>
+          <input id="game-title" data-path="game.title">
+        </div>
+        <div class="field">
+          <label for="game-id">Identificador</label>
+          <input id="game-id" data-path="game.id">
+        </div>
+        <div class="field">
+          <label for="game-version">Versão</label>
+          <input id="game-version" data-path="game.version">
+        </div>
+        <div class="field">
+          <label for="game-domain">Domínio</label>
+          <input
+            id="game-domain"
+            data-path="game.domain"
+            placeholder="Ex.: Biologia celular"
+          >
+        </div>
+        <div class="field">
+          <label for="game-audience">Público</label>
+          <input
+            id="game-audience"
+            data-path="game.audience"
+            placeholder="Ex.: 2º ano do Ensino Médio"
+          >
+        </div>
+        <div class="field">
+          <label for="game-author">Responsável pela autoria</label>
+          <input id="game-author" data-path="game.author.name">
+        </div>
+        <div class="field field--span-2">
+          <label for="game-description">Descrição</label>
+          <textarea id="game-description" data-path="game.description"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card__header">
+        <div>
+          <span class="badge">Dimensão pedagógica</span>
+          <h2>Objetivos de aprendizagem</h2>
+          <p class="helper">
+            Explicite a intenção que será relacionada a eventos observáveis e regras de evidência.
+          </p>
+        </div>
+        <button
+          class="button button--secondary button--small"
+          id="add-objective"
+          type="button"
+        >
+          Adicionar objetivo
+        </button>
+      </div>
+      <div class="stack" id="objective-list"></div>
+    </section>
+
+    <details class="card transversal-card">
+      <summary>
+        <span>
+          <span class="badge badge--purple">Eixos transversais</span>
+          <strong>Perfis de interação, acessibilidade / UDL e usabilidade</strong>
+        </span>
+        <small>Considerações aplicadas ao projeto inteiro</small>
+      </summary>
+      <div class="grid grid--2 transversal-grid">
+        <div class="field">
+          <label for="interaction-profiles">Perfis de interação</label>
+          <textarea
+            id="interaction-profiles"
+            data-path="transversalConfiguration.interactionProfiles"
+          ></textarea>
+        </div>
+        <div class="field">
+          <label for="accessibility-notes">Acessibilidade</label>
+          <textarea
+            id="accessibility-notes"
+            data-path="transversalConfiguration.accessibility"
+          ></textarea>
+        </div>
+        <div class="field">
+          <label for="udl-notes">Desenho Universal para a Aprendizagem</label>
+          <textarea
+            id="udl-notes"
+            data-path="transversalConfiguration.udl"
+          ></textarea>
+        </div>
+        <div class="field">
+          <label for="usability-notes">Usabilidade</label>
+          <textarea
+            id="usability-notes"
+            data-path="transversalConfiguration.usability"
+          ></textarea>
+        </div>
+      </div>
+    </details>
+
+    <section class="card" id="review">
+      <div class="card__header">
+        <div>
+          <span class="badge">Contrato declarativo</span>
+          <h2>Validação e JSON</h2>
+        </div>
+        <button
+          class="button button--secondary button--small"
+          id="validate-game"
+          type="button"
+        >
+          Validar definição
+        </button>
+      </div>
+      <div id="validation-status" class="status status--warning">
+        Aguardando validação.
+      </div>
+      <div class="issues" id="validation-issues"></div>
+      <details class="json-details">
+        <summary><strong>Prévia JSON</strong></summary>
+        <pre class="json-preview" id="json-preview"></pre>
+      </details>
+    </section>
+  </section>
+
+  <section
+    class="tab-panel"
+    id="panel-elements"
+    role="tabpanel"
+    aria-labelledby="tab-elements"
+    data-tab-panel="elements"
+    hidden
+  >
+    <section class="card elements-intro">
+      <div>
+        <span class="badge">Catálogo da experiência</span>
+        <h2>Jogos e cenas configurados</h2>
+        <p class="helper">
+          Cada item é configurado uma vez e pode ser referenciado por vários nós no fluxo.
+        </p>
+      </div>
+      <div class="toolbar">
+        <select id="activity-template" aria-label="Tipo de item">
+          <option value="quiz">Quiz</option>
+          <option value="memory">Jogo da memória</option>
+          <option value="sequencing">Sequenciamento</option>
+          <option value="drag-drop">Arrastar e encaixar</option>
+          <option value="scene">Cena</option>
+        </select>
+        <button
+          class="button button--secondary"
+          id="add-activity"
+          type="button"
+        >
+          Adicionar jogo ou cena
+        </button>
+      </div>
+    </section>
+    <div class="stack activity-stack" id="activities" aria-live="polite"></div>
+  </section>
+
+  <section
+    class="tab-panel tab-panel--flow"
+    id="panel-flow"
+    role="tabpanel"
+    aria-labelledby="tab-flow"
+    data-tab-panel="flow"
+    hidden
+  >
+    <section class="card flow-toolbar-card">
+      <div class="flow-toolbar-main">
+        <div>
+          <span class="badge">Editor visual · vis-network</span>
+          <h2>Fluxo orientado a eventos</h2>
+          <p class="helper">
+            Um nó referencia um jogo ou cena. A transição só ocorre quando o nó de origem emite o evento configurado.
+          </p>
+        </div>
+        <div class="toolbar">
+          <select id="flow-activity-select" aria-label="Jogo ou cena para adicionar"></select>
+          <button class="button" id="flow-add-node" type="button">
+            Adicionar nó
+          </button>
+        </div>
+      </div>
+      <div class="flow-toolbar-secondary">
+        <div class="toolbar">
+          <button
+            class="button button--secondary button--small"
+            id="flow-connect-selected"
+            type="button"
+            disabled
+          >
+            Conectar selecionado
+          </button>
+          <button
+            class="button button--secondary button--small"
+            id="flow-set-start"
+            type="button"
+            disabled
+          >
+            Definir início
+          </button>
+          <button
+            class="button button--secondary button--small"
+            id="flow-auto-layout"
+            type="button"
+          >
+            Organizar
+          </button>
+          <button
+            class="button button--secondary button--small"
+            id="flow-fit"
+            type="button"
+          >
+            Ajustar
+          </button>
+          <button
+            class="button button--danger button--small"
+            id="flow-delete-selected"
+            type="button"
+            disabled
+          >
+            Excluir
+          </button>
+        </div>
+        <div class="flow-kpis" aria-label="Resumo do fluxo">
+          <span><strong id="flow-node-count">0</strong> nós</span>
+          <span><strong id="flow-edge-count">0</strong> transições</span>
+          <span><strong id="flow-terminal-count">0</strong> finais</span>
+        </div>
+      </div>
+      <div class="status status--warning flow-mode-status" id="flow-mode-status" hidden></div>
+    </section>
+
+    <div class="flow-editor-layout">
+      <section class="card flow-canvas-card" aria-label="Grafo do fluxo">
+        <div id="flow-network" tabindex="0"></div>
+        <div class="flow-canvas-hint">
+          Arraste para reposicionar · botão direito abre ações · Delete remove a seleção
+        </div>
+      </section>
+      <aside class="card flow-inspector">
+        <div class="card__header">
+          <div>
+            <span class="badge badge--purple">Inspector</span>
+            <h2>Seleção</h2>
+          </div>
+        </div>
+        <div id="flow-selection">
+          <div class="empty">
+            Selecione um nó ou uma transição para editar.
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<div
+  class="modal-backdrop"
+  id="flow-transition-backdrop"
+  aria-hidden="true"
+  hidden
+>
+  <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="flow-transition-title">
+    <div class="card__header">
+      <div>
+        <span class="badge">Evento de saída</span>
+        <h2 id="flow-transition-title">Criar transição</h2>
+      </div>
+    </div>
+    <div class="grid grid--2">
+      <div class="field">
+        <label for="flow-transition-from">Origem</label>
+        <input id="flow-transition-from" readonly>
+      </div>
+      <div class="field">
+        <label for="flow-transition-to">Destino</label>
+        <input id="flow-transition-to" readonly>
+      </div>
+    </div>
+    <div class="field modal-event-field">
+      <label for="flow-transition-event">Evento que ativa a transição</label>
+      <select id="flow-transition-event"></select>
+      <small id="flow-transition-description"></small>
+    </div>
+    <div class="toolbar modal-actions">
+      <button
+        class="button button--secondary"
+        id="flow-transition-cancel"
+        type="button"
+      >
+        Cancelar
+      </button>
+      <button
+        class="button"
+        id="flow-transition-confirm"
+        type="button"
+      >
+        Salvar transição
+      </button>
+    </div>
+  </section>
+</div>
+
+<div
+  class="flow-context-menu"
+  id="flow-context-menu"
+  role="menu"
+  hidden
+></div>
+
+<script src="./vendor/vis-network/vis-network.min.js"></script>
+<script type="module" src="./js/authoring/app.js"></script>
+</body>
+</html>

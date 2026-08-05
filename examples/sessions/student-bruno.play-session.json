@@ -1,0 +1,2112 @@
+{
+  "schemaVersion": "5.0",
+  "session": {
+    "id": "session-student-bruno-0",
+    "gameId": "software-maintenance-branching",
+    "gameVersion": "1.0.0",
+    "player": {
+      "id": "student-bruno",
+      "displayName": "Bruno Lima",
+      "groupId": "ads-2026-1",
+      "groupName": "ADS — Turma 2026"
+    },
+    "status": "completed",
+    "startedAt": "2026-07-20T18:30:00.000Z",
+    "finishedAt": "2026-07-20T18:40:00.000Z",
+    "runtime": {
+      "type": "web",
+      "version": "5.0.0"
+    }
+  },
+  "events": [
+    {
+      "id": "event-student-bruno-1",
+      "sequence": 0,
+      "timestamp": "2026-07-20T18:30:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "game_started",
+      "payload": {
+        "title": "Missão Manutenção de Software"
+      }
+    },
+    {
+      "id": "event-student-bruno-2",
+      "sequence": 1,
+      "timestamp": "2026-07-20T18:30:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_started",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "payload": {
+        "name": "Abertura: missão de manutenção",
+        "templateId": "scene",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-bruno-3",
+      "sequence": 2,
+      "timestamp": "2026-07-20T18:30:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "interactionUnitId": "activity-scene-intro-content",
+      "mechanicId": "activity-scene-intro-content-presentation",
+      "payload": {
+        "contentType": "scene",
+        "title": "Uma decisão antes da próxima versão"
+      }
+    },
+    {
+      "id": "event-student-bruno-4",
+      "sequence": 3,
+      "timestamp": "2026-07-20T18:30:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "interactionUnitId": "activity-scene-intro-content",
+      "mechanicId": "activity-scene-intro-content-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 0
+      }
+    },
+    {
+      "id": "event-student-bruno-5",
+      "sequence": 4,
+      "timestamp": "2026-07-20T18:30:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_completed",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "cena_concluida"
+      }
+    },
+    {
+      "id": "event-student-bruno-6",
+      "sequence": 5,
+      "timestamp": "2026-07-20T18:30:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "cena_concluida",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000
+      }
+    },
+    {
+      "id": "event-student-bruno-7",
+      "sequence": 6,
+      "timestamp": "2026-07-20T18:30:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_started",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "payload": {
+        "name": "Quiz diagnóstico de manutenção",
+        "templateId": "quiz",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-bruno-8",
+      "sequence": 7,
+      "timestamp": "2026-07-20T18:30:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-presentation",
+      "payload": {
+        "position": 1,
+        "total": 2
+      }
+    },
+    {
+      "id": "event-student-bruno-9",
+      "sequence": 8,
+      "timestamp": "2026-07-20T18:31:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "option_selected",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-selection",
+      "payload": {
+        "optionId": "option-corrective"
+      }
+    },
+    {
+      "id": "event-student-bruno-10",
+      "sequence": 9,
+      "timestamp": "2026-07-20T18:31:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "question-corrective"
+      }
+    },
+    {
+      "id": "event-student-bruno-11",
+      "sequence": 10,
+      "timestamp": "2026-07-20T18:31:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-corrective",
+        "expectedValue": "option-corrective"
+      }
+    },
+    {
+      "id": "event-student-bruno-12",
+      "sequence": 11,
+      "timestamp": "2026-07-20T18:31:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-corrective",
+        "expectedValue": "option-corrective"
+      }
+    },
+    {
+      "id": "event-student-bruno-13",
+      "sequence": 12,
+      "timestamp": "2026-07-20T18:31:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "Correto: a manutenção corretiva remove uma falha observada."
+      }
+    },
+    {
+      "id": "event-student-bruno-14",
+      "sequence": 13,
+      "timestamp": "2026-07-20T18:31:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "score_changed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-bruno-15",
+      "sequence": 14,
+      "timestamp": "2026-07-20T18:31:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-bruno-16",
+      "sequence": 15,
+      "timestamp": "2026-07-20T18:31:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-presentation",
+      "payload": {
+        "position": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "event-student-bruno-17",
+      "sequence": 16,
+      "timestamp": "2026-07-20T18:31:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "option_selected",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-selection",
+      "payload": {
+        "optionId": "option-corrective-2"
+      }
+    },
+    {
+      "id": "event-student-bruno-18",
+      "sequence": 17,
+      "timestamp": "2026-07-20T18:31:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "question-adaptive"
+      }
+    },
+    {
+      "id": "event-student-bruno-19",
+      "sequence": 18,
+      "timestamp": "2026-07-20T18:31:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-evaluation",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "selectedValue": "option-corrective-2",
+        "expectedValue": "option-adaptive-2"
+      }
+    },
+    {
+      "id": "event-student-bruno-20",
+      "sequence": 19,
+      "timestamp": "2026-07-20T18:31:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_incorrect",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-evaluation",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "selectedValue": "option-corrective-2",
+        "expectedValue": "option-adaptive-2"
+      }
+    },
+    {
+      "id": "event-student-bruno-21",
+      "sequence": 20,
+      "timestamp": "2026-07-20T18:32:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-feedback",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "message": "Considere que o sistema precisa se adaptar a um novo ambiente."
+      }
+    },
+    {
+      "id": "event-student-bruno-22",
+      "sequence": 21,
+      "timestamp": "2026-07-20T18:32:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "score_changed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-score",
+      "payload": {
+        "scoreDelta": 0,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-bruno-23",
+      "sequence": 22,
+      "timestamp": "2026-07-20T18:32:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-progression",
+      "payload": {
+        "correct": false,
+        "attempts": 1,
+        "scoreDelta": 0
+      }
+    },
+    {
+      "id": "event-student-bruno-24",
+      "sequence": 23,
+      "timestamp": "2026-07-20T18:32:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "payload": {
+        "templateId": "quiz",
+        "score": 10,
+        "durationMs": 90000,
+        "completedUnits": 2,
+        "totalUnits": 2,
+        "flowEventType": "quiz_completo_errado"
+      }
+    },
+    {
+      "id": "event-student-bruno-25",
+      "sequence": 24,
+      "timestamp": "2026-07-20T18:32:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "quiz_completo_errado",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "payload": {
+        "templateId": "quiz",
+        "score": 10,
+        "durationMs": 90000
+      }
+    },
+    {
+      "id": "event-student-bruno-26",
+      "sequence": 25,
+      "timestamp": "2026-07-20T18:32:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_started",
+      "flowNodeId": "flow-remediation",
+      "activityId": "activity-scene-remediation",
+      "payload": {
+        "name": "Apoio: quatro tipos de manutenção",
+        "templateId": "scene",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-bruno-27",
+      "sequence": 26,
+      "timestamp": "2026-07-20T18:32:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-remediation",
+      "activityId": "activity-scene-remediation",
+      "interactionUnitId": "activity-scene-remediation-content",
+      "mechanicId": "activity-scene-remediation-content-presentation",
+      "payload": {
+        "contentType": "scene",
+        "title": "Pista antes de reorganizar o processo"
+      }
+    },
+    {
+      "id": "event-student-bruno-28",
+      "sequence": 27,
+      "timestamp": "2026-07-20T18:32:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-remediation",
+      "activityId": "activity-scene-remediation",
+      "interactionUnitId": "activity-scene-remediation-content",
+      "mechanicId": "activity-scene-remediation-content-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 0
+      }
+    },
+    {
+      "id": "event-student-bruno-29",
+      "sequence": 28,
+      "timestamp": "2026-07-20T18:32:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_completed",
+      "flowNodeId": "flow-remediation",
+      "activityId": "activity-scene-remediation",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "cena_concluida"
+      }
+    },
+    {
+      "id": "event-student-bruno-30",
+      "sequence": 29,
+      "timestamp": "2026-07-20T18:33:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "cena_concluida",
+      "flowNodeId": "flow-remediation",
+      "activityId": "activity-scene-remediation",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000
+      }
+    },
+    {
+      "id": "event-student-bruno-31",
+      "sequence": 30,
+      "timestamp": "2026-07-20T18:33:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_started",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "payload": {
+        "name": "Sequência da mudança controlada",
+        "templateId": "sequencing",
+        "flowNodeLabel": "Sequência (após apoio)"
+      }
+    },
+    {
+      "id": "event-student-bruno-32",
+      "sequence": 31,
+      "timestamp": "2026-07-20T18:33:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-presentation",
+      "payload": {
+        "position": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "event-student-bruno-33",
+      "sequence": 32,
+      "timestamp": "2026-07-20T18:33:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "sequence_submitted",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-reorder",
+      "payload": {
+        "order": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-bruno-34",
+      "sequence": 33,
+      "timestamp": "2026-07-20T18:33:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "sequence-change-control"
+      }
+    },
+    {
+      "id": "event-student-bruno-35",
+      "sequence": 34,
+      "timestamp": "2026-07-20T18:33:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ],
+        "expectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-bruno-36",
+      "sequence": 35,
+      "timestamp": "2026-07-20T18:33:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ],
+        "expectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-bruno-37",
+      "sequence": 36,
+      "timestamp": "2026-07-20T18:33:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "A sequência está correta."
+      }
+    },
+    {
+      "id": "event-student-bruno-38",
+      "sequence": 37,
+      "timestamp": "2026-07-20T18:33:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "score_changed",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-bruno-39",
+      "sequence": 38,
+      "timestamp": "2026-07-20T18:33:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-bruno-40",
+      "sequence": 39,
+      "timestamp": "2026-07-20T18:34:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_completed",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "payload": {
+        "templateId": "sequencing",
+        "score": 10,
+        "durationMs": 50000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "sequenciamento_completo_correto"
+      }
+    },
+    {
+      "id": "event-student-bruno-41",
+      "sequence": 40,
+      "timestamp": "2026-07-20T18:34:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "sequenciamento_completo_correto",
+      "flowNodeId": "flow-sequence-supported",
+      "activityId": "activity-sequencing-change",
+      "payload": {
+        "templateId": "sequencing",
+        "score": 10,
+        "durationMs": 50000
+      }
+    },
+    {
+      "id": "event-student-bruno-42",
+      "sequence": 41,
+      "timestamp": "2026-07-20T18:34:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_started",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "payload": {
+        "name": "Memória: tipo e finalidade",
+        "templateId": "memory",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-bruno-43",
+      "sequence": 42,
+      "timestamp": "2026-07-20T18:34:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-presentation",
+      "payload": {
+        "totalPairs": 4
+      }
+    },
+    {
+      "id": "event-student-bruno-44",
+      "sequence": 43,
+      "timestamp": "2026-07-20T18:34:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-corrective-left",
+        "pairId": "pair-corrective",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-bruno-45",
+      "sequence": 44,
+      "timestamp": "2026-07-20T18:34:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-adaptive-right",
+        "pairId": "pair-adaptive",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-bruno-46",
+      "sequence": 45,
+      "timestamp": "2026-07-20T18:34:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-corrective-left",
+          "pair-adaptive-right"
+        ],
+        "pairIds": [
+          "pair-corrective",
+          "pair-adaptive"
+        ]
+      }
+    },
+    {
+      "id": "event-student-bruno-47",
+      "sequence": 46,
+      "timestamp": "2026-07-20T18:34:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-bruno-48",
+      "sequence": 47,
+      "timestamp": "2026-07-20T18:34:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": null
+      }
+    },
+    {
+      "id": "event-student-bruno-49",
+      "sequence": 48,
+      "timestamp": "2026-07-20T18:34:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_incorrect",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": null
+      }
+    },
+    {
+      "id": "event-student-bruno-50",
+      "sequence": 49,
+      "timestamp": "2026-07-20T18:34:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "message": "Esses conceitos não formam um par. Observe-os novamente."
+      }
+    },
+    {
+      "id": "event-student-bruno-51",
+      "sequence": 50,
+      "timestamp": "2026-07-20T18:35:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-corrective-left",
+        "pairId": "pair-corrective",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-bruno-52",
+      "sequence": 51,
+      "timestamp": "2026-07-20T18:35:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-corrective-right",
+        "pairId": "pair-corrective",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-bruno-53",
+      "sequence": 52,
+      "timestamp": "2026-07-20T18:35:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-corrective-left",
+          "pair-corrective-right"
+        ],
+        "pairIds": [
+          "pair-corrective",
+          "pair-corrective"
+        ]
+      }
+    },
+    {
+      "id": "event-student-bruno-54",
+      "sequence": 53,
+      "timestamp": "2026-07-20T18:35:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 2,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-bruno-55",
+      "sequence": 54,
+      "timestamp": "2026-07-20T18:35:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-corrective-right"
+        ],
+        "expectedValue": "pair-corrective"
+      }
+    },
+    {
+      "id": "event-student-bruno-56",
+      "sequence": 55,
+      "timestamp": "2026-07-20T18:35:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-corrective-right"
+        ],
+        "expectedValue": "pair-corrective"
+      }
+    },
+    {
+      "id": "event-student-bruno-57",
+      "sequence": 56,
+      "timestamp": "2026-07-20T18:35:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-bruno-58",
+      "sequence": 57,
+      "timestamp": "2026-07-20T18:35:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-bruno-59",
+      "sequence": 58,
+      "timestamp": "2026-07-20T18:35:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-adaptive-left",
+        "pairId": "pair-adaptive",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-bruno-60",
+      "sequence": 59,
+      "timestamp": "2026-07-20T18:35:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-adaptive-right",
+        "pairId": "pair-adaptive",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-bruno-61",
+      "sequence": 60,
+      "timestamp": "2026-07-20T18:35:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-adaptive-left",
+          "pair-adaptive-right"
+        ],
+        "pairIds": [
+          "pair-adaptive",
+          "pair-adaptive"
+        ]
+      }
+    },
+    {
+      "id": "event-student-bruno-62",
+      "sequence": 61,
+      "timestamp": "2026-07-20T18:35:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 3,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-bruno-63",
+      "sequence": 62,
+      "timestamp": "2026-07-20T18:36:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 3,
+        "selectedValue": [
+          "pair-adaptive-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": "pair-adaptive"
+      }
+    },
+    {
+      "id": "event-student-bruno-64",
+      "sequence": 63,
+      "timestamp": "2026-07-20T18:36:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 3,
+        "selectedValue": [
+          "pair-adaptive-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": "pair-adaptive"
+      }
+    },
+    {
+      "id": "event-student-bruno-65",
+      "sequence": 64,
+      "timestamp": "2026-07-20T18:36:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 3,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-bruno-66",
+      "sequence": 65,
+      "timestamp": "2026-07-20T18:36:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 20
+      }
+    },
+    {
+      "id": "event-student-bruno-67",
+      "sequence": 66,
+      "timestamp": "2026-07-20T18:36:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-perfective-left",
+        "pairId": "pair-perfective",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-bruno-68",
+      "sequence": 67,
+      "timestamp": "2026-07-20T18:36:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-perfective-right",
+        "pairId": "pair-perfective",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-bruno-69",
+      "sequence": 68,
+      "timestamp": "2026-07-20T18:36:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-perfective-left",
+          "pair-perfective-right"
+        ],
+        "pairIds": [
+          "pair-perfective",
+          "pair-perfective"
+        ]
+      }
+    },
+    {
+      "id": "event-student-bruno-70",
+      "sequence": 69,
+      "timestamp": "2026-07-20T18:36:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 4,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-bruno-71",
+      "sequence": 70,
+      "timestamp": "2026-07-20T18:36:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 4,
+        "selectedValue": [
+          "pair-perfective-left",
+          "pair-perfective-right"
+        ],
+        "expectedValue": "pair-perfective"
+      }
+    },
+    {
+      "id": "event-student-bruno-72",
+      "sequence": 71,
+      "timestamp": "2026-07-20T18:36:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 4,
+        "selectedValue": [
+          "pair-perfective-left",
+          "pair-perfective-right"
+        ],
+        "expectedValue": "pair-perfective"
+      }
+    },
+    {
+      "id": "event-student-bruno-73",
+      "sequence": 72,
+      "timestamp": "2026-07-20T18:36:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 4,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-bruno-74",
+      "sequence": 73,
+      "timestamp": "2026-07-20T18:36:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 30
+      }
+    },
+    {
+      "id": "event-student-bruno-75",
+      "sequence": 74,
+      "timestamp": "2026-07-20T18:37:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-preventive-left",
+        "pairId": "pair-preventive",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-bruno-76",
+      "sequence": 75,
+      "timestamp": "2026-07-20T18:37:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-preventive-right",
+        "pairId": "pair-preventive",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-bruno-77",
+      "sequence": 76,
+      "timestamp": "2026-07-20T18:37:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-preventive-left",
+          "pair-preventive-right"
+        ],
+        "pairIds": [
+          "pair-preventive",
+          "pair-preventive"
+        ]
+      }
+    },
+    {
+      "id": "event-student-bruno-78",
+      "sequence": 77,
+      "timestamp": "2026-07-20T18:37:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 5,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-bruno-79",
+      "sequence": 78,
+      "timestamp": "2026-07-20T18:37:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 5,
+        "selectedValue": [
+          "pair-preventive-left",
+          "pair-preventive-right"
+        ],
+        "expectedValue": "pair-preventive"
+      }
+    },
+    {
+      "id": "event-student-bruno-80",
+      "sequence": 79,
+      "timestamp": "2026-07-20T18:37:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 5,
+        "selectedValue": [
+          "pair-preventive-left",
+          "pair-preventive-right"
+        ],
+        "expectedValue": "pair-preventive"
+      }
+    },
+    {
+      "id": "event-student-bruno-81",
+      "sequence": 80,
+      "timestamp": "2026-07-20T18:37:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 5,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-bruno-82",
+      "sequence": 81,
+      "timestamp": "2026-07-20T18:37:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 40
+      }
+    },
+    {
+      "id": "event-student-bruno-83",
+      "sequence": 82,
+      "timestamp": "2026-07-20T18:37:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 5,
+        "scoreDelta": 40
+      }
+    },
+    {
+      "id": "event-student-bruno-84",
+      "sequence": 83,
+      "timestamp": "2026-07-20T18:37:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "payload": {
+        "templateId": "memory",
+        "score": 40,
+        "durationMs": 215000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "memoria_completa"
+      }
+    },
+    {
+      "id": "event-student-bruno-85",
+      "sequence": 84,
+      "timestamp": "2026-07-20T18:37:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "memoria_completa",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "payload": {
+        "templateId": "memory",
+        "score": 40,
+        "durationMs": 215000
+      }
+    },
+    {
+      "id": "event-student-bruno-86",
+      "sequence": 85,
+      "timestamp": "2026-07-20T18:38:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_started",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "payload": {
+        "name": "Classificação de solicitações",
+        "templateId": "drag-drop",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-bruno-87",
+      "sequence": 86,
+      "timestamp": "2026-07-20T18:38:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-presentation",
+      "payload": {
+        "position": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "event-student-bruno-88",
+      "sequence": 87,
+      "timestamp": "2026-07-20T18:38:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-bug",
+        "zoneId": "zone-corrective"
+      }
+    },
+    {
+      "id": "event-student-bruno-89",
+      "sequence": 88,
+      "timestamp": "2026-07-20T18:38:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-api",
+        "zoneId": "zone-adaptive"
+      }
+    },
+    {
+      "id": "event-student-bruno-90",
+      "sequence": 89,
+      "timestamp": "2026-07-20T18:38:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-speed",
+        "zoneId": "zone-perfective"
+      }
+    },
+    {
+      "id": "event-student-bruno-91",
+      "sequence": 90,
+      "timestamp": "2026-07-20T18:38:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-refactor",
+        "zoneId": "zone-preventive"
+      }
+    },
+    {
+      "id": "event-student-bruno-92",
+      "sequence": 91,
+      "timestamp": "2026-07-20T18:38:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "placement_submitted",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "placements": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        }
+      }
+    },
+    {
+      "id": "event-student-bruno-93",
+      "sequence": 92,
+      "timestamp": "2026-07-20T18:38:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "placement-maintenance-cases"
+      }
+    },
+    {
+      "id": "event-student-bruno-94",
+      "sequence": 93,
+      "timestamp": "2026-07-20T18:38:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        },
+        "expectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        }
+      }
+    },
+    {
+      "id": "event-student-bruno-95",
+      "sequence": 94,
+      "timestamp": "2026-07-20T18:38:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        },
+        "expectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        }
+      }
+    },
+    {
+      "id": "event-student-bruno-96",
+      "sequence": 95,
+      "timestamp": "2026-07-20T18:38:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "Classificação correta."
+      }
+    },
+    {
+      "id": "event-student-bruno-97",
+      "sequence": 96,
+      "timestamp": "2026-07-20T18:39:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "score_changed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-bruno-98",
+      "sequence": 97,
+      "timestamp": "2026-07-20T18:39:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-bruno-99",
+      "sequence": 98,
+      "timestamp": "2026-07-20T18:39:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_completed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "payload": {
+        "templateId": "drag-drop",
+        "score": 10,
+        "durationMs": 70000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "encaixe_completo_correto"
+      }
+    },
+    {
+      "id": "event-student-bruno-100",
+      "sequence": 99,
+      "timestamp": "2026-07-20T18:39:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "encaixe_completo_correto",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "payload": {
+        "templateId": "drag-drop",
+        "score": 10,
+        "durationMs": 70000
+      }
+    },
+    {
+      "id": "event-student-bruno-101",
+      "sequence": 100,
+      "timestamp": "2026-07-20T18:39:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_started",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "payload": {
+        "name": "Encerramento da missão",
+        "templateId": "scene",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-bruno-102",
+      "sequence": 101,
+      "timestamp": "2026-07-20T18:39:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "interactionUnitId": "activity-scene-finish-content",
+      "mechanicId": "activity-scene-finish-content-presentation",
+      "payload": {
+        "contentType": "scene",
+        "title": "Mudança pronta para seguir"
+      }
+    },
+    {
+      "id": "event-student-bruno-103",
+      "sequence": 102,
+      "timestamp": "2026-07-20T18:39:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "interactionUnitId": "activity-scene-finish-content",
+      "mechanicId": "activity-scene-finish-content-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 0
+      }
+    },
+    {
+      "id": "event-student-bruno-104",
+      "sequence": 103,
+      "timestamp": "2026-07-20T18:39:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "activity_completed",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "cena_concluida"
+      }
+    },
+    {
+      "id": "event-student-bruno-105",
+      "sequence": 104,
+      "timestamp": "2026-07-20T18:39:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "cena_concluida",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000
+      }
+    },
+    {
+      "id": "event-student-bruno-106",
+      "sequence": 105,
+      "timestamp": "2026-07-20T18:40:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-bruno-0",
+      "playerId": "student-bruno",
+      "type": "game_completed",
+      "payload": {
+        "score": 70,
+        "completedActivities": 7,
+        "totalActivities": 8
+      }
+    }
+  ],
+  "derivedData": {
+    "learningEvents": [],
+    "evidences": [],
+    "objectiveSummaries": []
+  },
+  "summary": {
+    "score": 70,
+    "completedActivities": 7,
+    "totalActivities": 8,
+    "totalFlowNodes": 8,
+    "completionRate": 1,
+    "correctEvaluations": 7,
+    "totalEvaluations": 9,
+    "accuracy": 0.7777777777777778,
+    "durationMs": 600000
+  }
+}

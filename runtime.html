@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Runtime jogável com fluxo de atividades educacionais heterogêneas."
+  >
+  <title>Runtime Jogável</title>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/runtime.css">
+</head>
+<body>
+<header class="app-header">
+  <div>
+    <h1>Runtime Jogável</h1>
+    <p>Execute ramificações acionadas por eventos e preserve o traço completo da sessão.</p>
+  </div>
+  <nav class="toolbar">
+    <a class="button button--secondary" href="./authoring.html">Autoria</a>
+    <a class="button button--secondary" href="./analytics.html">Analytics</a>
+  </nav>
+</header>
+
+<main class="runtime-shell">
+  <section class="load-grid">
+    <article class="card">
+      <div class="card__header">
+        <div>
+          <span class="badge">Definição do jogo</span>
+          <h2>Carregar experiência</h2>
+        </div>
+      </div>
+      <div class="toolbar">
+        <label class="button" for="game-file">Importar JSON</label>
+        <input class="file-input" id="game-file" type="file" accept=".json,application/json">
+        <button class="button button--secondary" id="load-draft" type="button">Rascunho da autoria</button>
+        <select id="runtime-example-select" aria-label="Exemplo para carregar">
+          <option value="software">Engenharia de Software</option>
+          <option value="biology">Biologia celular</option>
+        </select>
+        <button class="button button--secondary" id="load-example" type="button">Carregar exemplo</button>
+      </div>
+      <div class="status status--warning" id="load-status" style="margin-top:1rem">
+        Nenhum jogo carregado.
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card__header">
+        <div>
+          <span class="badge">Jogador e turma</span>
+          <h2>Identificação da sessão</h2>
+        </div>
+      </div>
+      <div class="grid grid--2">
+        <div class="field">
+          <label for="player-id">Identificador *</label>
+          <input id="player-id" placeholder="ex.: aluno-014">
+        </div>
+        <div class="field">
+          <label for="player-name">Nome *</label>
+          <input id="player-name" placeholder="Nome do jogador">
+        </div>
+        <div class="field">
+          <label for="group-id">Identificador da turma</label>
+          <input id="group-id" placeholder="ex.: ads-2026-1">
+        </div>
+        <div class="field">
+          <label for="group-name">Nome da turma</label>
+          <input id="group-name" placeholder="ADS — Turma 2026">
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="card" id="game-overview" hidden>
+    <div class="card__header">
+      <div>
+        <span class="badge">Fluxo da experiência</span>
+        <h2 id="overview-title"></h2>
+        <p id="overview-description"></p>
+      </div>
+      <button class="button" id="start-game" type="button">Iniciar sessão</button>
+    </div>
+    <div class="runtime-flow" id="overview-flow"></div>
+  </section>
+
+  <section class="card" id="play-section" hidden>
+    <div class="runtime-progress">
+      <div>
+        <div class="progress-track">
+          <div class="progress-fill" id="activity-progress"></div>
+        </div>
+        <small id="activity-progress-text"></small>
+      </div>
+      <div class="runtime-score">
+        <strong id="session-score">0 pontos</strong>
+        <small id="session-player"></small>
+      </div>
+    </div>
+
+    <div class="activity-heading">
+      <span class="badge" id="activity-type"></span>
+      <h2 id="activity-name"></h2>
+    </div>
+
+    <div id="activity-runtime"></div>
+
+    <div class="toolbar runtime-footer">
+      <button class="button button--danger" id="finish-session" type="button">
+        Encerrar sessão
+      </button>
+      <small id="event-count">0 eventos registrados</small>
+    </div>
+  </section>
+
+  <section class="card" id="completion-section" hidden>
+    <div class="card__header">
+      <div>
+        <span class="badge">Sessão finalizada</span>
+        <h2 id="completion-title">Resultado</h2>
+      </div>
+    </div>
+
+    <div class="metric-grid">
+      <div class="metric">
+        <strong id="metric-score">0</strong>
+        <span>pontos</span>
+      </div>
+      <div class="metric">
+        <strong id="metric-activities">0</strong>
+        <span>etapas percorridas</span>
+      </div>
+      <div class="metric">
+        <strong id="metric-accuracy">0%</strong>
+        <span>acurácia bruta</span>
+      </div>
+      <div class="metric">
+        <strong id="metric-events">0</strong>
+        <span>eventos</span>
+      </div>
+    </div>
+
+    <div class="toolbar" style="margin-top:1rem">
+      <button class="button" id="export-session" type="button">
+        Exportar play-session.json
+      </button>
+      <button class="button button--secondary" id="restart-session" type="button">
+        Nova sessão
+      </button>
+    </div>
+  </section>
+
+  <details class="card">
+    <summary>
+      <strong>Traço da sessão</strong>
+      <span class="helper">Log integral e temporalmente ordenado.</span>
+    </summary>
+    <div class="event-log" id="event-log" style="margin-top:1rem">
+      <div class="empty">A sessão ainda não produziu eventos.</div>
+    </div>
+  </details>
+</main>
+
+<script type="module" src="./js/runtime/app.js"></script>
+</body>
+</html>

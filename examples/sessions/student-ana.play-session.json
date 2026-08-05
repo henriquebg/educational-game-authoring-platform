@@ -1,0 +1,1876 @@
+{
+  "schemaVersion": "5.0",
+  "session": {
+    "id": "session-student-ana-0",
+    "gameId": "software-maintenance-branching",
+    "gameVersion": "1.0.0",
+    "player": {
+      "id": "student-ana",
+      "displayName": "Ana Souza",
+      "groupId": "ads-2026-1",
+      "groupName": "ADS — Turma 2026"
+    },
+    "status": "completed",
+    "startedAt": "2026-07-20T18:00:00.000Z",
+    "finishedAt": "2026-07-20T18:08:50.000Z",
+    "runtime": {
+      "type": "web",
+      "version": "5.0.0"
+    }
+  },
+  "events": [
+    {
+      "id": "event-student-ana-1",
+      "sequence": 0,
+      "timestamp": "2026-07-20T18:00:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "game_started",
+      "payload": {
+        "title": "Missão Manutenção de Software"
+      }
+    },
+    {
+      "id": "event-student-ana-2",
+      "sequence": 1,
+      "timestamp": "2026-07-20T18:00:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_started",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "payload": {
+        "name": "Abertura: missão de manutenção",
+        "templateId": "scene",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-ana-3",
+      "sequence": 2,
+      "timestamp": "2026-07-20T18:00:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "interactionUnitId": "activity-scene-intro-content",
+      "mechanicId": "activity-scene-intro-content-presentation",
+      "payload": {
+        "contentType": "scene",
+        "title": "Uma decisão antes da próxima versão"
+      }
+    },
+    {
+      "id": "event-student-ana-4",
+      "sequence": 3,
+      "timestamp": "2026-07-20T18:00:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "interactionUnitId": "activity-scene-intro-content",
+      "mechanicId": "activity-scene-intro-content-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 0
+      }
+    },
+    {
+      "id": "event-student-ana-5",
+      "sequence": 4,
+      "timestamp": "2026-07-20T18:00:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_completed",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "cena_concluida"
+      }
+    },
+    {
+      "id": "event-student-ana-6",
+      "sequence": 5,
+      "timestamp": "2026-07-20T18:00:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "cena_concluida",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000
+      }
+    },
+    {
+      "id": "event-student-ana-7",
+      "sequence": 6,
+      "timestamp": "2026-07-20T18:00:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_started",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "payload": {
+        "name": "Quiz diagnóstico de manutenção",
+        "templateId": "quiz",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-ana-8",
+      "sequence": 7,
+      "timestamp": "2026-07-20T18:00:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-presentation",
+      "payload": {
+        "position": 1,
+        "total": 2
+      }
+    },
+    {
+      "id": "event-student-ana-9",
+      "sequence": 8,
+      "timestamp": "2026-07-20T18:01:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "option_selected",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-selection",
+      "payload": {
+        "optionId": "option-corrective"
+      }
+    },
+    {
+      "id": "event-student-ana-10",
+      "sequence": 9,
+      "timestamp": "2026-07-20T18:01:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "question-corrective"
+      }
+    },
+    {
+      "id": "event-student-ana-11",
+      "sequence": 10,
+      "timestamp": "2026-07-20T18:01:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-corrective",
+        "expectedValue": "option-corrective"
+      }
+    },
+    {
+      "id": "event-student-ana-12",
+      "sequence": 11,
+      "timestamp": "2026-07-20T18:01:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-corrective",
+        "expectedValue": "option-corrective"
+      }
+    },
+    {
+      "id": "event-student-ana-13",
+      "sequence": 12,
+      "timestamp": "2026-07-20T18:01:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "Correto: a manutenção corretiva remove uma falha observada."
+      }
+    },
+    {
+      "id": "event-student-ana-14",
+      "sequence": 13,
+      "timestamp": "2026-07-20T18:01:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "score_changed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-ana-15",
+      "sequence": 14,
+      "timestamp": "2026-07-20T18:01:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-ana-16",
+      "sequence": 15,
+      "timestamp": "2026-07-20T18:01:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-presentation",
+      "payload": {
+        "position": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "event-student-ana-17",
+      "sequence": 16,
+      "timestamp": "2026-07-20T18:01:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "option_selected",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-selection",
+      "payload": {
+        "optionId": "option-adaptive-2"
+      }
+    },
+    {
+      "id": "event-student-ana-18",
+      "sequence": 17,
+      "timestamp": "2026-07-20T18:01:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "question-adaptive"
+      }
+    },
+    {
+      "id": "event-student-ana-19",
+      "sequence": 18,
+      "timestamp": "2026-07-20T18:01:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-adaptive-2",
+        "expectedValue": "option-adaptive-2"
+      }
+    },
+    {
+      "id": "event-student-ana-20",
+      "sequence": 19,
+      "timestamp": "2026-07-20T18:01:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-adaptive-2",
+        "expectedValue": "option-adaptive-2"
+      }
+    },
+    {
+      "id": "event-student-ana-21",
+      "sequence": 20,
+      "timestamp": "2026-07-20T18:02:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "Correto: a manutenção adaptativa acompanha mudanças externas."
+      }
+    },
+    {
+      "id": "event-student-ana-22",
+      "sequence": 21,
+      "timestamp": "2026-07-20T18:02:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "score_changed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 20
+      }
+    },
+    {
+      "id": "event-student-ana-23",
+      "sequence": 22,
+      "timestamp": "2026-07-20T18:02:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-ana-24",
+      "sequence": 23,
+      "timestamp": "2026-07-20T18:02:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "payload": {
+        "templateId": "quiz",
+        "score": 20,
+        "durationMs": 90000,
+        "completedUnits": 2,
+        "totalUnits": 2,
+        "flowEventType": "quiz_completo_correto"
+      }
+    },
+    {
+      "id": "event-student-ana-25",
+      "sequence": 24,
+      "timestamp": "2026-07-20T18:02:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "quiz_completo_correto",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "payload": {
+        "templateId": "quiz",
+        "score": 20,
+        "durationMs": 90000
+      }
+    },
+    {
+      "id": "event-student-ana-26",
+      "sequence": 25,
+      "timestamp": "2026-07-20T18:02:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_started",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "payload": {
+        "name": "Sequência da mudança controlada",
+        "templateId": "sequencing",
+        "flowNodeLabel": "Sequência (caminho direto)"
+      }
+    },
+    {
+      "id": "event-student-ana-27",
+      "sequence": 26,
+      "timestamp": "2026-07-20T18:02:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-presentation",
+      "payload": {
+        "position": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "event-student-ana-28",
+      "sequence": 27,
+      "timestamp": "2026-07-20T18:02:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "sequence_submitted",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-reorder",
+      "payload": {
+        "order": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-ana-29",
+      "sequence": 28,
+      "timestamp": "2026-07-20T18:02:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "sequence-change-control"
+      }
+    },
+    {
+      "id": "event-student-ana-30",
+      "sequence": 29,
+      "timestamp": "2026-07-20T18:02:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ],
+        "expectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-ana-31",
+      "sequence": 30,
+      "timestamp": "2026-07-20T18:03:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ],
+        "expectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-ana-32",
+      "sequence": 31,
+      "timestamp": "2026-07-20T18:03:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "A sequência está correta."
+      }
+    },
+    {
+      "id": "event-student-ana-33",
+      "sequence": 32,
+      "timestamp": "2026-07-20T18:03:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "score_changed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-ana-34",
+      "sequence": 33,
+      "timestamp": "2026-07-20T18:03:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-ana-35",
+      "sequence": 34,
+      "timestamp": "2026-07-20T18:03:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_completed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "payload": {
+        "templateId": "sequencing",
+        "score": 10,
+        "durationMs": 50000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "sequenciamento_completo_correto"
+      }
+    },
+    {
+      "id": "event-student-ana-36",
+      "sequence": 35,
+      "timestamp": "2026-07-20T18:03:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "sequenciamento_completo_correto",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "payload": {
+        "templateId": "sequencing",
+        "score": 10,
+        "durationMs": 50000
+      }
+    },
+    {
+      "id": "event-student-ana-37",
+      "sequence": 36,
+      "timestamp": "2026-07-20T18:03:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_started",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "payload": {
+        "name": "Memória: tipo e finalidade",
+        "templateId": "memory",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-ana-38",
+      "sequence": 37,
+      "timestamp": "2026-07-20T18:03:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-presentation",
+      "payload": {
+        "totalPairs": 4
+      }
+    },
+    {
+      "id": "event-student-ana-39",
+      "sequence": 38,
+      "timestamp": "2026-07-20T18:03:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-corrective-left",
+        "pairId": "pair-corrective",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-ana-40",
+      "sequence": 39,
+      "timestamp": "2026-07-20T18:03:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-corrective-right",
+        "pairId": "pair-corrective",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-ana-41",
+      "sequence": 40,
+      "timestamp": "2026-07-20T18:04:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-corrective-left",
+          "pair-corrective-right"
+        ],
+        "pairIds": [
+          "pair-corrective",
+          "pair-corrective"
+        ]
+      }
+    },
+    {
+      "id": "event-student-ana-42",
+      "sequence": 41,
+      "timestamp": "2026-07-20T18:04:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-ana-43",
+      "sequence": 42,
+      "timestamp": "2026-07-20T18:04:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-corrective-right"
+        ],
+        "expectedValue": "pair-corrective"
+      }
+    },
+    {
+      "id": "event-student-ana-44",
+      "sequence": 43,
+      "timestamp": "2026-07-20T18:04:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-corrective-right"
+        ],
+        "expectedValue": "pair-corrective"
+      }
+    },
+    {
+      "id": "event-student-ana-45",
+      "sequence": 44,
+      "timestamp": "2026-07-20T18:04:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-ana-46",
+      "sequence": 45,
+      "timestamp": "2026-07-20T18:04:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-ana-47",
+      "sequence": 46,
+      "timestamp": "2026-07-20T18:04:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-adaptive-left",
+        "pairId": "pair-adaptive",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-ana-48",
+      "sequence": 47,
+      "timestamp": "2026-07-20T18:04:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-adaptive-right",
+        "pairId": "pair-adaptive",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-ana-49",
+      "sequence": 48,
+      "timestamp": "2026-07-20T18:04:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-adaptive-left",
+          "pair-adaptive-right"
+        ],
+        "pairIds": [
+          "pair-adaptive",
+          "pair-adaptive"
+        ]
+      }
+    },
+    {
+      "id": "event-student-ana-50",
+      "sequence": 49,
+      "timestamp": "2026-07-20T18:04:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 2,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-ana-51",
+      "sequence": 50,
+      "timestamp": "2026-07-20T18:04:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "selectedValue": [
+          "pair-adaptive-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": "pair-adaptive"
+      }
+    },
+    {
+      "id": "event-student-ana-52",
+      "sequence": 51,
+      "timestamp": "2026-07-20T18:04:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "selectedValue": [
+          "pair-adaptive-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": "pair-adaptive"
+      }
+    },
+    {
+      "id": "event-student-ana-53",
+      "sequence": 52,
+      "timestamp": "2026-07-20T18:05:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-ana-54",
+      "sequence": 53,
+      "timestamp": "2026-07-20T18:05:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 20
+      }
+    },
+    {
+      "id": "event-student-ana-55",
+      "sequence": 54,
+      "timestamp": "2026-07-20T18:05:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-perfective-left",
+        "pairId": "pair-perfective",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-ana-56",
+      "sequence": 55,
+      "timestamp": "2026-07-20T18:05:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-perfective-right",
+        "pairId": "pair-perfective",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-ana-57",
+      "sequence": 56,
+      "timestamp": "2026-07-20T18:05:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-perfective-left",
+          "pair-perfective-right"
+        ],
+        "pairIds": [
+          "pair-perfective",
+          "pair-perfective"
+        ]
+      }
+    },
+    {
+      "id": "event-student-ana-58",
+      "sequence": 57,
+      "timestamp": "2026-07-20T18:05:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 3,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-ana-59",
+      "sequence": 58,
+      "timestamp": "2026-07-20T18:05:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 3,
+        "selectedValue": [
+          "pair-perfective-left",
+          "pair-perfective-right"
+        ],
+        "expectedValue": "pair-perfective"
+      }
+    },
+    {
+      "id": "event-student-ana-60",
+      "sequence": 59,
+      "timestamp": "2026-07-20T18:05:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 3,
+        "selectedValue": [
+          "pair-perfective-left",
+          "pair-perfective-right"
+        ],
+        "expectedValue": "pair-perfective"
+      }
+    },
+    {
+      "id": "event-student-ana-61",
+      "sequence": 60,
+      "timestamp": "2026-07-20T18:05:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 3,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-ana-62",
+      "sequence": 61,
+      "timestamp": "2026-07-20T18:05:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 30
+      }
+    },
+    {
+      "id": "event-student-ana-63",
+      "sequence": 62,
+      "timestamp": "2026-07-20T18:05:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-preventive-left",
+        "pairId": "pair-preventive",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-ana-64",
+      "sequence": 63,
+      "timestamp": "2026-07-20T18:05:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-preventive-right",
+        "pairId": "pair-preventive",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-ana-65",
+      "sequence": 64,
+      "timestamp": "2026-07-20T18:06:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-preventive-left",
+          "pair-preventive-right"
+        ],
+        "pairIds": [
+          "pair-preventive",
+          "pair-preventive"
+        ]
+      }
+    },
+    {
+      "id": "event-student-ana-66",
+      "sequence": 65,
+      "timestamp": "2026-07-20T18:06:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 4,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-ana-67",
+      "sequence": 66,
+      "timestamp": "2026-07-20T18:06:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 4,
+        "selectedValue": [
+          "pair-preventive-left",
+          "pair-preventive-right"
+        ],
+        "expectedValue": "pair-preventive"
+      }
+    },
+    {
+      "id": "event-student-ana-68",
+      "sequence": 67,
+      "timestamp": "2026-07-20T18:06:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 4,
+        "selectedValue": [
+          "pair-preventive-left",
+          "pair-preventive-right"
+        ],
+        "expectedValue": "pair-preventive"
+      }
+    },
+    {
+      "id": "event-student-ana-69",
+      "sequence": 68,
+      "timestamp": "2026-07-20T18:06:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 4,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-ana-70",
+      "sequence": 69,
+      "timestamp": "2026-07-20T18:06:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 40
+      }
+    },
+    {
+      "id": "event-student-ana-71",
+      "sequence": 70,
+      "timestamp": "2026-07-20T18:06:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 4,
+        "scoreDelta": 40
+      }
+    },
+    {
+      "id": "event-student-ana-72",
+      "sequence": 71,
+      "timestamp": "2026-07-20T18:06:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "payload": {
+        "templateId": "memory",
+        "score": 40,
+        "durationMs": 180000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "memoria_completa"
+      }
+    },
+    {
+      "id": "event-student-ana-73",
+      "sequence": 72,
+      "timestamp": "2026-07-20T18:06:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "memoria_completa",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "payload": {
+        "templateId": "memory",
+        "score": 40,
+        "durationMs": 180000
+      }
+    },
+    {
+      "id": "event-student-ana-74",
+      "sequence": 73,
+      "timestamp": "2026-07-20T18:06:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_started",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "payload": {
+        "name": "Classificação de solicitações",
+        "templateId": "drag-drop",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-ana-75",
+      "sequence": 74,
+      "timestamp": "2026-07-20T18:07:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-presentation",
+      "payload": {
+        "position": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "event-student-ana-76",
+      "sequence": 75,
+      "timestamp": "2026-07-20T18:07:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-bug",
+        "zoneId": "zone-corrective"
+      }
+    },
+    {
+      "id": "event-student-ana-77",
+      "sequence": 76,
+      "timestamp": "2026-07-20T18:07:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-api",
+        "zoneId": "zone-adaptive"
+      }
+    },
+    {
+      "id": "event-student-ana-78",
+      "sequence": 77,
+      "timestamp": "2026-07-20T18:07:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-speed",
+        "zoneId": "zone-perfective"
+      }
+    },
+    {
+      "id": "event-student-ana-79",
+      "sequence": 78,
+      "timestamp": "2026-07-20T18:07:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-refactor",
+        "zoneId": "zone-preventive"
+      }
+    },
+    {
+      "id": "event-student-ana-80",
+      "sequence": 79,
+      "timestamp": "2026-07-20T18:07:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "placement_submitted",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "placements": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        }
+      }
+    },
+    {
+      "id": "event-student-ana-81",
+      "sequence": 80,
+      "timestamp": "2026-07-20T18:07:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "placement-maintenance-cases"
+      }
+    },
+    {
+      "id": "event-student-ana-82",
+      "sequence": 81,
+      "timestamp": "2026-07-20T18:07:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        },
+        "expectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        }
+      }
+    },
+    {
+      "id": "event-student-ana-83",
+      "sequence": 82,
+      "timestamp": "2026-07-20T18:07:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        },
+        "expectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        }
+      }
+    },
+    {
+      "id": "event-student-ana-84",
+      "sequence": 83,
+      "timestamp": "2026-07-20T18:07:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "Classificação correta."
+      }
+    },
+    {
+      "id": "event-student-ana-85",
+      "sequence": 84,
+      "timestamp": "2026-07-20T18:07:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "score_changed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-ana-86",
+      "sequence": 85,
+      "timestamp": "2026-07-20T18:07:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-ana-87",
+      "sequence": 86,
+      "timestamp": "2026-07-20T18:08:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_completed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "payload": {
+        "templateId": "drag-drop",
+        "score": 10,
+        "durationMs": 70000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "encaixe_completo_correto"
+      }
+    },
+    {
+      "id": "event-student-ana-88",
+      "sequence": 87,
+      "timestamp": "2026-07-20T18:08:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "encaixe_completo_correto",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "payload": {
+        "templateId": "drag-drop",
+        "score": 10,
+        "durationMs": 70000
+      }
+    },
+    {
+      "id": "event-student-ana-89",
+      "sequence": 88,
+      "timestamp": "2026-07-20T18:08:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_started",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "payload": {
+        "name": "Encerramento da missão",
+        "templateId": "scene",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-ana-90",
+      "sequence": 89,
+      "timestamp": "2026-07-20T18:08:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "interactionUnitId": "activity-scene-finish-content",
+      "mechanicId": "activity-scene-finish-content-presentation",
+      "payload": {
+        "contentType": "scene",
+        "title": "Mudança pronta para seguir"
+      }
+    },
+    {
+      "id": "event-student-ana-91",
+      "sequence": 90,
+      "timestamp": "2026-07-20T18:08:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "interactionUnitId": "activity-scene-finish-content",
+      "mechanicId": "activity-scene-finish-content-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 0
+      }
+    },
+    {
+      "id": "event-student-ana-92",
+      "sequence": 91,
+      "timestamp": "2026-07-20T18:08:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "activity_completed",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "cena_concluida"
+      }
+    },
+    {
+      "id": "event-student-ana-93",
+      "sequence": 92,
+      "timestamp": "2026-07-20T18:08:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "cena_concluida",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000
+      }
+    },
+    {
+      "id": "event-student-ana-94",
+      "sequence": 93,
+      "timestamp": "2026-07-20T18:08:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-ana-0",
+      "playerId": "student-ana",
+      "type": "game_completed",
+      "payload": {
+        "score": 80,
+        "completedActivities": 6,
+        "totalActivities": 8
+      }
+    }
+  ],
+  "derivedData": {
+    "learningEvents": [],
+    "evidences": [],
+    "objectiveSummaries": []
+  },
+  "summary": {
+    "score": 80,
+    "completedActivities": 6,
+    "totalActivities": 8,
+    "totalFlowNodes": 8,
+    "completionRate": 1,
+    "correctEvaluations": 8,
+    "totalEvaluations": 8,
+    "accuracy": 1,
+    "durationMs": 530000
+  }
+}

@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Learning analytics individual, coletivo e por traço completo da sessão."
+  >
+  <title>Analytics de Turma</title>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/analytics.css">
+</head>
+<body>
+<header class="app-header">
+  <div>
+    <h1>Avaliação e Analytics</h1>
+    <p>Importe várias sessões, avalie a turma e inspecione cada trajetória.</p>
+  </div>
+  <nav class="toolbar">
+    <a class="button button--secondary" href="./authoring.html">Autoria</a>
+    <a class="button button--secondary" href="./runtime.html">Runtime</a>
+  </nav>
+</header>
+
+<main class="analytics-shell">
+  <section class="load-grid">
+    <article class="card">
+      <div class="card__header">
+        <div>
+          <span class="badge">Game definition</span>
+          <h2>Definição do jogo</h2>
+        </div>
+      </div>
+      <div class="toolbar">
+        <label class="button" for="analytics-game">Importar jogo</label>
+        <input class="file-input" id="analytics-game" type="file" accept=".json,application/json">
+        <button class="button button--secondary" id="analytics-draft" type="button">Jogo local</button>
+        <select id="analytics-example-select" aria-label="Exemplo para carregar">
+          <option value="software">Engenharia de Software</option>
+          <option value="biology">Biologia celular</option>
+        </select>
+        <button class="button button--secondary" id="analytics-example" type="button">Carregar exemplo</button>
+      </div>
+      <div class="status status--warning" id="game-status" style="margin-top:1rem">
+        Definição não carregada.
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card__header">
+        <div>
+          <span class="badge">Play sessions</span>
+          <h2>Sessões da turma</h2>
+        </div>
+      </div>
+      <div class="toolbar">
+        <label class="button" for="session-files">Importar sessões</label>
+        <input
+          class="file-input"
+          id="session-files"
+          type="file"
+          accept=".json,application/json"
+          multiple
+        >
+        <button class="button button--secondary" id="load-local-sessions" type="button">
+          Sessões locais
+        </button>
+        <button class="button button--secondary" id="load-example-sessions" type="button">
+          Sessões de Engenharia de Software
+        </button>
+        <button class="button button--danger" id="clear-sessions" type="button">
+          Limpar
+        </button>
+      </div>
+      <div class="status status--warning" id="session-status" style="margin-top:1rem">
+        Nenhuma sessão carregada.
+      </div>
+    </article>
+  </section>
+
+  <section class="card">
+    <div class="card__header">
+      <div>
+        <span class="badge">Validação do conjunto</span>
+        <h2>Arquivos importados</h2>
+      </div>
+      <button class="button" id="process-analytics" type="button">
+        Processar analytics
+      </button>
+    </div>
+    <div class="import-report" id="import-report">
+      <div class="empty">Nenhum arquivo processado.</div>
+    </div>
+  </section>
+
+  <section id="dashboard" hidden>
+    <div class="metric-grid" id="class-metrics"></div>
+
+    <div class="analytics-grid">
+      <section class="card">
+        <div class="card__header">
+          <div>
+            <span class="badge">Aprendizagem</span>
+            <h2>Objetivos da turma</h2>
+          </div>
+        </div>
+        <div class="stack" id="objective-results"></div>
+      </section>
+
+      <section class="card">
+        <div class="card__header">
+          <div>
+            <span class="badge">Game design</span>
+            <h2>Atividades</h2>
+          </div>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Atividade</th>
+                <th>Tipo</th>
+                <th>Acurácia inicial</th>
+                <th>Tempo médio</th>
+              </tr>
+            </thead>
+            <tbody id="activity-results"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <section class="card">
+      <div class="card__header">
+        <div>
+          <span class="badge">Turma</span>
+          <h2>Jogadores</h2>
+        </div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Jogador</th>
+              <th>Turma</th>
+              <th>Sessões</th>
+              <th>Concluídas</th>
+              <th>Acurácia média</th>
+              <th>Última</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="player-results"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="analytics-grid">
+      <section class="card">
+        <div class="card__header">
+          <div>
+            <span class="badge">Jogador</span>
+            <h2 id="player-detail-title">Selecione um jogador</h2>
+          </div>
+        </div>
+        <div id="player-detail">
+          <div class="empty">Use a tabela de jogadores para abrir os detalhes.</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card__header">
+          <div>
+            <span class="badge">Sessão</span>
+            <h2>Traço completo</h2>
+          </div>
+          <select id="trace-session-select" disabled>
+            <option>Selecione uma sessão</option>
+          </select>
+        </div>
+        <div id="session-insights"></div>
+        <div class="trace" id="session-trace">
+          <div class="empty">Nenhuma sessão selecionada.</div>
+        </div>
+      </section>
+    </section>
+
+    <section class="card">
+      <div class="card__header">
+        <div>
+          <span class="badge">Dificuldade por unidade</span>
+          <h2>Unidades de interação</h2>
+        </div>
+      </div>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Atividade</th>
+              <th>Unidade</th>
+              <th>Observações</th>
+              <th>Acurácia na primeira tentativa</th>
+            </tr>
+          </thead>
+          <tbody id="unit-results"></tbody>
+        </table>
+      </div>
+    </section>
+  </section>
+</main>
+
+<script type="module" src="./js/analytics/app.js"></script>
+</body>
+</html>

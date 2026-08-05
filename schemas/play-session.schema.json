@@ -1,0 +1,417 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/play-session-5.0.schema.json",
+  "title": "Play Session 5.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "session",
+    "events",
+    "derivedData",
+    "summary"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "5.0"
+    },
+    "session": {
+      "$ref": "#/$defs/session"
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/gameplayEvent"
+      }
+    },
+    "derivedData": {
+      "$ref": "#/$defs/derivedData"
+    },
+    "summary": {
+      "$ref": "#/$defs/summary"
+    }
+  },
+  "$defs": {
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "player": {
+      "type": "object",
+      "required": [
+        "id",
+        "displayName"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "displayName": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "groupId": {
+          "type": "string"
+        },
+        "groupName": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "runtime": {
+      "type": "object",
+      "required": [
+        "type",
+        "version"
+      ],
+      "properties": {
+        "type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "version": {
+          "$ref": "#/$defs/nonEmptyString"
+        }
+      },
+      "additionalProperties": true
+    },
+    "session": {
+      "type": "object",
+      "required": [
+        "id",
+        "gameId",
+        "gameVersion",
+        "player",
+        "status",
+        "startedAt",
+        "runtime"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "gameId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "gameVersion": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "player": {
+          "$ref": "#/$defs/player"
+        },
+        "status": {
+          "enum": [
+            "idle",
+            "running",
+            "completed"
+          ]
+        },
+        "startedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "finishedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "runtime": {
+          "$ref": "#/$defs/runtime"
+        }
+      },
+      "additionalProperties": false
+    },
+    "gameplayEvent": {
+      "type": "object",
+      "required": [
+        "id",
+        "sequence",
+        "timestamp",
+        "gameId",
+        "gameVersion",
+        "sessionId",
+        "playerId",
+        "type",
+        "payload"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sequence": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "timestamp": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "gameId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "gameVersion": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sessionId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "playerId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "type": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "flowNodeId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "activityId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "interactionUnitId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "mechanicId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "payload": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "learningEvent": {
+      "type": "object",
+      "required": [
+        "id",
+        "definitionId",
+        "sourceEventId",
+        "objectiveId",
+        "activityId",
+        "interactionUnitId",
+        "mechanicId",
+        "eventType",
+        "occurredAt",
+        "generatedAt",
+        "payload"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "definitionId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "sourceEventId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "objectiveId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "flowNodeId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "activityId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "interactionUnitId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "mechanicId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "eventType": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "occurredAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "generatedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "payload": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "id",
+        "ruleId",
+        "learningEventDefinitionId",
+        "objectiveId",
+        "evidenceType",
+        "value",
+        "score",
+        "interpretation",
+        "generatedAt",
+        "sourceLearningEventIds",
+        "sourceGameplayEventIds"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "ruleId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "learningEventDefinitionId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "objectiveId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "evidenceType": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "value": {},
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "interpretation": {
+          "enum": [
+            "achieved",
+            "developing",
+            "insufficient"
+          ]
+        },
+        "generatedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "sourceLearningEventIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        },
+        "sourceGameplayEventIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/nonEmptyString"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "objectiveSummary": {
+      "type": "object",
+      "required": [
+        "objectiveId",
+        "statement",
+        "score",
+        "interpretation",
+        "evidenceCount"
+      ],
+      "properties": {
+        "objectiveId": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "statement": {
+          "$ref": "#/$defs/nonEmptyString"
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "interpretation": {
+          "enum": [
+            "achieved",
+            "developing",
+            "insufficient"
+          ]
+        },
+        "evidenceCount": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "derivedData": {
+      "type": "object",
+      "required": [
+        "learningEvents",
+        "evidences",
+        "objectiveSummaries"
+      ],
+      "properties": {
+        "learningEvents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/learningEvent"
+          }
+        },
+        "evidences": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "objectiveSummaries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/objectiveSummary"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "score",
+        "completedActivities",
+        "totalActivities",
+        "totalFlowNodes",
+        "completionRate",
+        "correctEvaluations",
+        "totalEvaluations",
+        "accuracy",
+        "durationMs"
+      ],
+      "properties": {
+        "score": {
+          "type": "number"
+        },
+        "completedActivities": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "totalActivities": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "totalFlowNodes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "completionRate": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "correctEvaluations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "totalEvaluations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "accuracy": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "durationMs": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

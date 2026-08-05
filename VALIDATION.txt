@@ -1,0 +1,90 @@
+POC 5.0 — REGISTRO DE VALIDAÇÃO
+Data: 2026-07-29
+
+1. SUÍTE AUTOMATIZADA
+
+Comando:
+  npm test
+
+Resultado:
+  18 testes aprovados
+  0 falhas
+
+Cobertura funcional:
+  - separação entre atividade configurada e ocorrência no fluxo;
+  - reutilização da mesma atividade em nós distintos;
+  - ramificação correta e incorreta do quiz;
+  - convergência de caminhos;
+  - encerramento em nó terminal;
+  - cenas e quatro templates de jogos;
+  - rastreabilidade por flowNodeId;
+  - eventos de aprendizagem, evidências e analytics;
+  - exemplos de Engenharia de Software e Biologia.
+
+2. VALIDAÇÃO DE DOMÍNIO
+
+Comando:
+  npm run validate:examples
+
+Resultado:
+  examples/game-mixed-software-maintenance.json: válido, sem avisos
+  examples/game-biology-cell.json: válido, sem avisos
+
+3. JSON SCHEMA DRAFT 2020-12
+
+Os dois esquemas foram compilados em modo estrito com Ajv 8.17.1.
+
+Comando:
+  npm run validate:schemas
+
+Resultado:
+  schemas/game-definition.schema.json: compilado
+  schemas/play-session.schema.json: compilado
+  2 definições completas de jogo: válidas
+  4 sessões de exemplo: válidas
+
+Observação:
+  examples/game-empty.json é um rascunho de autoria e permanece
+  intencionalmente inválido até que o autor preencha o objetivo de
+  aprendizagem.
+
+4. VERIFICAÇÃO DOS MÓDULOS
+
+Comando:
+  npm run check:browser-js
+
+Resultado:
+  42 módulos JavaScript verificados
+
+5. DEMONSTRAÇÃO DO RUNTIME
+
+Comando:
+  npm run demo:runtime
+
+Resultado:
+  validação: aprovada
+  execução: concluída
+  eventos de gameplay: 113
+  eventos de aprendizagem: 10
+  evidências: 5
+
+6. QA EM NAVEGADOR HEADLESS
+
+Autoria:
+  - três abas carregadas sem erros de console;
+  - 7 jogos/cenas do exemplo de Biologia exibidos colapsados;
+  - grafo vis-network renderizado com 8 nós, 10 transições e 1 final;
+  - nomes, tipos e eventos exibidos sem marcação literal;
+  - adição de uma ocorrência duplicada validada no exemplo de Software.
+  - layout de 390 px validado sem extravasamento horizontal.
+
+Runtime:
+  - exemplo de Biologia carregado sem erros;
+  - cena inicial emitiu cena_concluida;
+  - transição para o quiz diagnóstico confirmada;
+  - caminho incorreto do quiz de Software chegou à cena de apoio.
+
+Analytics:
+  - exemplo de Software e 4 sessões carregados;
+  - dashboard coletivo e tabela com 4 jogadores renderizados;
+  - nenhum erro de console ou de recurso.

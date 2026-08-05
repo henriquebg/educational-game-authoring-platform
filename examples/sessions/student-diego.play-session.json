@@ -1,0 +1,2191 @@
+{
+  "schemaVersion": "5.0",
+  "session": {
+    "id": "session-student-diego-0",
+    "gameId": "software-maintenance-branching",
+    "gameVersion": "1.0.0",
+    "player": {
+      "id": "student-diego",
+      "displayName": "Diego Alves",
+      "groupId": "ads-2026-1",
+      "groupName": "ADS — Turma 2026"
+    },
+    "status": "completed",
+    "startedAt": "2026-07-20T19:30:00.000Z",
+    "finishedAt": "2026-07-20T19:40:00.000Z",
+    "runtime": {
+      "type": "web",
+      "version": "5.0.0"
+    }
+  },
+  "events": [
+    {
+      "id": "event-student-diego-1",
+      "sequence": 0,
+      "timestamp": "2026-07-20T19:30:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "game_started",
+      "payload": {
+        "title": "Missão Manutenção de Software"
+      }
+    },
+    {
+      "id": "event-student-diego-2",
+      "sequence": 1,
+      "timestamp": "2026-07-20T19:30:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_started",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "payload": {
+        "name": "Abertura: missão de manutenção",
+        "templateId": "scene",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-diego-3",
+      "sequence": 2,
+      "timestamp": "2026-07-20T19:30:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "interactionUnitId": "activity-scene-intro-content",
+      "mechanicId": "activity-scene-intro-content-presentation",
+      "payload": {
+        "contentType": "scene",
+        "title": "Uma decisão antes da próxima versão"
+      }
+    },
+    {
+      "id": "event-student-diego-4",
+      "sequence": 3,
+      "timestamp": "2026-07-20T19:30:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "interactionUnitId": "activity-scene-intro-content",
+      "mechanicId": "activity-scene-intro-content-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 0
+      }
+    },
+    {
+      "id": "event-student-diego-5",
+      "sequence": 4,
+      "timestamp": "2026-07-20T19:30:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_completed",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "cena_concluida"
+      }
+    },
+    {
+      "id": "event-student-diego-6",
+      "sequence": 5,
+      "timestamp": "2026-07-20T19:30:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "cena_concluida",
+      "flowNodeId": "flow-intro",
+      "activityId": "activity-scene-intro",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000
+      }
+    },
+    {
+      "id": "event-student-diego-7",
+      "sequence": 6,
+      "timestamp": "2026-07-20T19:30:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_started",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "payload": {
+        "name": "Quiz diagnóstico de manutenção",
+        "templateId": "quiz",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-diego-8",
+      "sequence": 7,
+      "timestamp": "2026-07-20T19:30:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-presentation",
+      "payload": {
+        "position": 1,
+        "total": 2
+      }
+    },
+    {
+      "id": "event-student-diego-9",
+      "sequence": 8,
+      "timestamp": "2026-07-20T19:31:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "option_selected",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-selection",
+      "payload": {
+        "optionId": "option-corrective"
+      }
+    },
+    {
+      "id": "event-student-diego-10",
+      "sequence": 9,
+      "timestamp": "2026-07-20T19:31:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "question-corrective"
+      }
+    },
+    {
+      "id": "event-student-diego-11",
+      "sequence": 10,
+      "timestamp": "2026-07-20T19:31:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-corrective",
+        "expectedValue": "option-corrective"
+      }
+    },
+    {
+      "id": "event-student-diego-12",
+      "sequence": 11,
+      "timestamp": "2026-07-20T19:31:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-corrective",
+        "expectedValue": "option-corrective"
+      }
+    },
+    {
+      "id": "event-student-diego-13",
+      "sequence": 12,
+      "timestamp": "2026-07-20T19:31:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "Correto: a manutenção corretiva remove uma falha observada."
+      }
+    },
+    {
+      "id": "event-student-diego-14",
+      "sequence": 13,
+      "timestamp": "2026-07-20T19:31:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "score_changed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-diego-15",
+      "sequence": 14,
+      "timestamp": "2026-07-20T19:31:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-corrective",
+      "mechanicId": "question-corrective-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-diego-16",
+      "sequence": 15,
+      "timestamp": "2026-07-20T19:31:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-presentation",
+      "payload": {
+        "position": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "event-student-diego-17",
+      "sequence": 16,
+      "timestamp": "2026-07-20T19:31:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "option_selected",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-selection",
+      "payload": {
+        "optionId": "option-adaptive-2"
+      }
+    },
+    {
+      "id": "event-student-diego-18",
+      "sequence": 17,
+      "timestamp": "2026-07-20T19:31:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "question-adaptive"
+      }
+    },
+    {
+      "id": "event-student-diego-19",
+      "sequence": 18,
+      "timestamp": "2026-07-20T19:31:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-adaptive-2",
+        "expectedValue": "option-adaptive-2"
+      }
+    },
+    {
+      "id": "event-student-diego-20",
+      "sequence": 19,
+      "timestamp": "2026-07-20T19:31:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": "option-adaptive-2",
+        "expectedValue": "option-adaptive-2"
+      }
+    },
+    {
+      "id": "event-student-diego-21",
+      "sequence": 20,
+      "timestamp": "2026-07-20T19:32:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "Correto: a manutenção adaptativa acompanha mudanças externas."
+      }
+    },
+    {
+      "id": "event-student-diego-22",
+      "sequence": 21,
+      "timestamp": "2026-07-20T19:32:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "score_changed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 20
+      }
+    },
+    {
+      "id": "event-student-diego-23",
+      "sequence": 22,
+      "timestamp": "2026-07-20T19:32:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "interactionUnitId": "question-adaptive",
+      "mechanicId": "question-adaptive-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-diego-24",
+      "sequence": 23,
+      "timestamp": "2026-07-20T19:32:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_completed",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "payload": {
+        "templateId": "quiz",
+        "score": 20,
+        "durationMs": 90000,
+        "completedUnits": 2,
+        "totalUnits": 2,
+        "flowEventType": "quiz_completo_correto"
+      }
+    },
+    {
+      "id": "event-student-diego-25",
+      "sequence": 24,
+      "timestamp": "2026-07-20T19:32:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "quiz_completo_correto",
+      "flowNodeId": "flow-diagnostic",
+      "activityId": "activity-quiz-diagnostic",
+      "payload": {
+        "templateId": "quiz",
+        "score": 20,
+        "durationMs": 90000
+      }
+    },
+    {
+      "id": "event-student-diego-26",
+      "sequence": 25,
+      "timestamp": "2026-07-20T19:32:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_started",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "payload": {
+        "name": "Sequência da mudança controlada",
+        "templateId": "sequencing",
+        "flowNodeLabel": "Sequência (caminho direto)"
+      }
+    },
+    {
+      "id": "event-student-diego-27",
+      "sequence": 26,
+      "timestamp": "2026-07-20T19:32:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-presentation",
+      "payload": {
+        "position": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "event-student-diego-28",
+      "sequence": 27,
+      "timestamp": "2026-07-20T19:32:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "sequence_changed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-reorder",
+      "payload": {
+        "order": [
+          "step-impact",
+          "step-understand",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-29",
+      "sequence": 28,
+      "timestamp": "2026-07-20T19:32:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "sequence_submitted",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-reorder",
+      "payload": {
+        "order": [
+          "step-impact",
+          "step-understand",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-30",
+      "sequence": 29,
+      "timestamp": "2026-07-20T19:32:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "sequence-change-control"
+      }
+    },
+    {
+      "id": "event-student-diego-31",
+      "sequence": 30,
+      "timestamp": "2026-07-20T19:33:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-evaluation",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "selectedValue": [
+          "step-impact",
+          "step-understand",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ],
+        "expectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-32",
+      "sequence": 31,
+      "timestamp": "2026-07-20T19:33:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_incorrect",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-evaluation",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "selectedValue": [
+          "step-impact",
+          "step-understand",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ],
+        "expectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-33",
+      "sequence": 32,
+      "timestamp": "2026-07-20T19:33:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-feedback",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "message": "A ordem ainda não representa o processo esperado."
+      }
+    },
+    {
+      "id": "event-student-diego-34",
+      "sequence": 33,
+      "timestamp": "2026-07-20T19:33:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "sequence_changed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-reorder",
+      "payload": {
+        "order": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-35",
+      "sequence": 34,
+      "timestamp": "2026-07-20T19:33:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "sequence_submitted",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-reorder",
+      "payload": {
+        "order": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-36",
+      "sequence": 35,
+      "timestamp": "2026-07-20T19:33:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-attempts",
+      "payload": {
+        "attempt": 2,
+        "interactionUnitId": "sequence-change-control"
+      }
+    },
+    {
+      "id": "event-student-diego-37",
+      "sequence": 36,
+      "timestamp": "2026-07-20T19:33:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "selectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ],
+        "expectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-38",
+      "sequence": 37,
+      "timestamp": "2026-07-20T19:33:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "selectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ],
+        "expectedValue": [
+          "step-understand",
+          "step-impact",
+          "step-implement",
+          "step-test",
+          "step-release"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-39",
+      "sequence": 38,
+      "timestamp": "2026-07-20T19:33:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "message": "A sequência está correta."
+      }
+    },
+    {
+      "id": "event-student-diego-40",
+      "sequence": 39,
+      "timestamp": "2026-07-20T19:33:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "score_changed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-score",
+      "payload": {
+        "scoreDelta": 8,
+        "score": 8
+      }
+    },
+    {
+      "id": "event-student-diego-41",
+      "sequence": 40,
+      "timestamp": "2026-07-20T19:33:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "interactionUnitId": "sequence-change-control",
+      "mechanicId": "sequence-change-control-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 2,
+        "scoreDelta": 8
+      }
+    },
+    {
+      "id": "event-student-diego-42",
+      "sequence": 41,
+      "timestamp": "2026-07-20T19:34:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_completed",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "payload": {
+        "templateId": "sequencing",
+        "score": 8,
+        "durationMs": 85000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "sequenciamento_completo_correto"
+      }
+    },
+    {
+      "id": "event-student-diego-43",
+      "sequence": 42,
+      "timestamp": "2026-07-20T19:34:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "sequenciamento_completo_correto",
+      "flowNodeId": "flow-sequence-direct",
+      "activityId": "activity-sequencing-change",
+      "payload": {
+        "templateId": "sequencing",
+        "score": 8,
+        "durationMs": 85000
+      }
+    },
+    {
+      "id": "event-student-diego-44",
+      "sequence": 43,
+      "timestamp": "2026-07-20T19:34:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_started",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "payload": {
+        "name": "Memória: tipo e finalidade",
+        "templateId": "memory",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-diego-45",
+      "sequence": 44,
+      "timestamp": "2026-07-20T19:34:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-presentation",
+      "payload": {
+        "totalPairs": 4
+      }
+    },
+    {
+      "id": "event-student-diego-46",
+      "sequence": 45,
+      "timestamp": "2026-07-20T19:34:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-corrective-left",
+        "pairId": "pair-corrective",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-diego-47",
+      "sequence": 46,
+      "timestamp": "2026-07-20T19:34:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-adaptive-right",
+        "pairId": "pair-adaptive",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-diego-48",
+      "sequence": 47,
+      "timestamp": "2026-07-20T19:34:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-corrective-left",
+          "pair-adaptive-right"
+        ],
+        "pairIds": [
+          "pair-corrective",
+          "pair-adaptive"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-49",
+      "sequence": 48,
+      "timestamp": "2026-07-20T19:34:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-diego-50",
+      "sequence": 49,
+      "timestamp": "2026-07-20T19:34:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": null
+      }
+    },
+    {
+      "id": "event-student-diego-51",
+      "sequence": 50,
+      "timestamp": "2026-07-20T19:34:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_incorrect",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": null
+      }
+    },
+    {
+      "id": "event-student-diego-52",
+      "sequence": 51,
+      "timestamp": "2026-07-20T19:34:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": false,
+        "attempt": 1,
+        "message": "Esses conceitos não formam um par. Observe-os novamente."
+      }
+    },
+    {
+      "id": "event-student-diego-53",
+      "sequence": 52,
+      "timestamp": "2026-07-20T19:35:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-corrective-left",
+        "pairId": "pair-corrective",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-diego-54",
+      "sequence": 53,
+      "timestamp": "2026-07-20T19:35:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-corrective-right",
+        "pairId": "pair-corrective",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-diego-55",
+      "sequence": 54,
+      "timestamp": "2026-07-20T19:35:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-corrective-left",
+          "pair-corrective-right"
+        ],
+        "pairIds": [
+          "pair-corrective",
+          "pair-corrective"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-56",
+      "sequence": 55,
+      "timestamp": "2026-07-20T19:35:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 2,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-diego-57",
+      "sequence": 56,
+      "timestamp": "2026-07-20T19:35:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-corrective-right"
+        ],
+        "expectedValue": "pair-corrective"
+      }
+    },
+    {
+      "id": "event-student-diego-58",
+      "sequence": 57,
+      "timestamp": "2026-07-20T19:35:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "selectedValue": [
+          "pair-corrective-left",
+          "pair-corrective-right"
+        ],
+        "expectedValue": "pair-corrective"
+      }
+    },
+    {
+      "id": "event-student-diego-59",
+      "sequence": 58,
+      "timestamp": "2026-07-20T19:35:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 2,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-diego-60",
+      "sequence": 59,
+      "timestamp": "2026-07-20T19:35:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-diego-61",
+      "sequence": 60,
+      "timestamp": "2026-07-20T19:35:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-adaptive-left",
+        "pairId": "pair-adaptive",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-diego-62",
+      "sequence": 61,
+      "timestamp": "2026-07-20T19:35:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-adaptive-right",
+        "pairId": "pair-adaptive",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-diego-63",
+      "sequence": 62,
+      "timestamp": "2026-07-20T19:35:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-adaptive-left",
+          "pair-adaptive-right"
+        ],
+        "pairIds": [
+          "pair-adaptive",
+          "pair-adaptive"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-64",
+      "sequence": 63,
+      "timestamp": "2026-07-20T19:35:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 3,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-diego-65",
+      "sequence": 64,
+      "timestamp": "2026-07-20T19:36:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 3,
+        "selectedValue": [
+          "pair-adaptive-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": "pair-adaptive"
+      }
+    },
+    {
+      "id": "event-student-diego-66",
+      "sequence": 65,
+      "timestamp": "2026-07-20T19:36:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 3,
+        "selectedValue": [
+          "pair-adaptive-left",
+          "pair-adaptive-right"
+        ],
+        "expectedValue": "pair-adaptive"
+      }
+    },
+    {
+      "id": "event-student-diego-67",
+      "sequence": 66,
+      "timestamp": "2026-07-20T19:36:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 3,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-diego-68",
+      "sequence": 67,
+      "timestamp": "2026-07-20T19:36:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 20
+      }
+    },
+    {
+      "id": "event-student-diego-69",
+      "sequence": 68,
+      "timestamp": "2026-07-20T19:36:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-perfective-left",
+        "pairId": "pair-perfective",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-diego-70",
+      "sequence": 69,
+      "timestamp": "2026-07-20T19:36:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-perfective-right",
+        "pairId": "pair-perfective",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-diego-71",
+      "sequence": 70,
+      "timestamp": "2026-07-20T19:36:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-perfective-left",
+          "pair-perfective-right"
+        ],
+        "pairIds": [
+          "pair-perfective",
+          "pair-perfective"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-72",
+      "sequence": 71,
+      "timestamp": "2026-07-20T19:36:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 4,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-diego-73",
+      "sequence": 72,
+      "timestamp": "2026-07-20T19:36:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 4,
+        "selectedValue": [
+          "pair-perfective-left",
+          "pair-perfective-right"
+        ],
+        "expectedValue": "pair-perfective"
+      }
+    },
+    {
+      "id": "event-student-diego-74",
+      "sequence": 73,
+      "timestamp": "2026-07-20T19:36:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 4,
+        "selectedValue": [
+          "pair-perfective-left",
+          "pair-perfective-right"
+        ],
+        "expectedValue": "pair-perfective"
+      }
+    },
+    {
+      "id": "event-student-diego-75",
+      "sequence": 74,
+      "timestamp": "2026-07-20T19:36:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 4,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-diego-76",
+      "sequence": 75,
+      "timestamp": "2026-07-20T19:36:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 30
+      }
+    },
+    {
+      "id": "event-student-diego-77",
+      "sequence": 76,
+      "timestamp": "2026-07-20T19:37:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-preventive-left",
+        "pairId": "pair-preventive",
+        "side": "left"
+      }
+    },
+    {
+      "id": "event-student-diego-78",
+      "sequence": 77,
+      "timestamp": "2026-07-20T19:37:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "card_revealed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardId": "pair-preventive-right",
+        "pairId": "pair-preventive",
+        "side": "right"
+      }
+    },
+    {
+      "id": "event-student-diego-79",
+      "sequence": 78,
+      "timestamp": "2026-07-20T19:37:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "pair_selected",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-reveal",
+      "payload": {
+        "cardIds": [
+          "pair-preventive-left",
+          "pair-preventive-right"
+        ],
+        "pairIds": [
+          "pair-preventive",
+          "pair-preventive"
+        ]
+      }
+    },
+    {
+      "id": "event-student-diego-80",
+      "sequence": 79,
+      "timestamp": "2026-07-20T19:37:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-attempts",
+      "payload": {
+        "attempt": 5,
+        "interactionUnitId": "memory-maintenance-types"
+      }
+    },
+    {
+      "id": "event-student-diego-81",
+      "sequence": 80,
+      "timestamp": "2026-07-20T19:37:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 5,
+        "selectedValue": [
+          "pair-preventive-left",
+          "pair-preventive-right"
+        ],
+        "expectedValue": "pair-preventive"
+      }
+    },
+    {
+      "id": "event-student-diego-82",
+      "sequence": 81,
+      "timestamp": "2026-07-20T19:37:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 5,
+        "selectedValue": [
+          "pair-preventive-left",
+          "pair-preventive-right"
+        ],
+        "expectedValue": "pair-preventive"
+      }
+    },
+    {
+      "id": "event-student-diego-83",
+      "sequence": 82,
+      "timestamp": "2026-07-20T19:37:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 5,
+        "message": "Par encontrado."
+      }
+    },
+    {
+      "id": "event-student-diego-84",
+      "sequence": 83,
+      "timestamp": "2026-07-20T19:37:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "score_changed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 40
+      }
+    },
+    {
+      "id": "event-student-diego-85",
+      "sequence": 84,
+      "timestamp": "2026-07-20T19:37:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "interactionUnitId": "memory-maintenance-types",
+      "mechanicId": "memory-maintenance-types-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 5,
+        "scoreDelta": 40
+      }
+    },
+    {
+      "id": "event-student-diego-86",
+      "sequence": 85,
+      "timestamp": "2026-07-20T19:37:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_completed",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "payload": {
+        "templateId": "memory",
+        "score": 40,
+        "durationMs": 215000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "memoria_completa"
+      }
+    },
+    {
+      "id": "event-student-diego-87",
+      "sequence": 86,
+      "timestamp": "2026-07-20T19:37:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "memoria_completa",
+      "flowNodeId": "flow-memory",
+      "activityId": "activity-memory-maintenance",
+      "payload": {
+        "templateId": "memory",
+        "score": 40,
+        "durationMs": 215000
+      }
+    },
+    {
+      "id": "event-student-diego-88",
+      "sequence": 87,
+      "timestamp": "2026-07-20T19:38:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_started",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "payload": {
+        "name": "Classificação de solicitações",
+        "templateId": "drag-drop",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-diego-89",
+      "sequence": 88,
+      "timestamp": "2026-07-20T19:38:10.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-presentation",
+      "payload": {
+        "position": 1,
+        "total": 1
+      }
+    },
+    {
+      "id": "event-student-diego-90",
+      "sequence": 89,
+      "timestamp": "2026-07-20T19:38:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-bug",
+        "zoneId": "zone-corrective"
+      }
+    },
+    {
+      "id": "event-student-diego-91",
+      "sequence": 90,
+      "timestamp": "2026-07-20T19:38:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-api",
+        "zoneId": "zone-adaptive"
+      }
+    },
+    {
+      "id": "event-student-diego-92",
+      "sequence": 91,
+      "timestamp": "2026-07-20T19:38:25.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-speed",
+        "zoneId": "zone-perfective"
+      }
+    },
+    {
+      "id": "event-student-diego-93",
+      "sequence": 92,
+      "timestamp": "2026-07-20T19:38:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "item_placed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "itemId": "case-refactor",
+        "zoneId": "zone-preventive"
+      }
+    },
+    {
+      "id": "event-student-diego-94",
+      "sequence": 93,
+      "timestamp": "2026-07-20T19:38:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "placement_submitted",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-placement",
+      "payload": {
+        "placements": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        }
+      }
+    },
+    {
+      "id": "event-student-diego-95",
+      "sequence": 94,
+      "timestamp": "2026-07-20T19:38:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "attempt_registered",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-attempts",
+      "payload": {
+        "attempt": 1,
+        "interactionUnitId": "placement-maintenance-cases"
+      }
+    },
+    {
+      "id": "event-student-diego-96",
+      "sequence": 95,
+      "timestamp": "2026-07-20T19:38:45.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_completed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        },
+        "expectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        }
+      }
+    },
+    {
+      "id": "event-student-diego-97",
+      "sequence": 96,
+      "timestamp": "2026-07-20T19:38:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "evaluation_correct",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-evaluation",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "selectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        },
+        "expectedValue": {
+          "case-bug": "zone-corrective",
+          "case-api": "zone-adaptive",
+          "case-speed": "zone-perfective",
+          "case-refactor": "zone-preventive"
+        }
+      }
+    },
+    {
+      "id": "event-student-diego-98",
+      "sequence": 97,
+      "timestamp": "2026-07-20T19:38:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "feedback_presented",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-feedback",
+      "payload": {
+        "correct": true,
+        "attempt": 1,
+        "message": "Classificação correta."
+      }
+    },
+    {
+      "id": "event-student-diego-99",
+      "sequence": 98,
+      "timestamp": "2026-07-20T19:39:00.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "score_changed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-score",
+      "payload": {
+        "scoreDelta": 10,
+        "score": 10
+      }
+    },
+    {
+      "id": "event-student-diego-100",
+      "sequence": 99,
+      "timestamp": "2026-07-20T19:39:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "interactionUnitId": "placement-maintenance-cases",
+      "mechanicId": "placement-maintenance-cases-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 10
+      }
+    },
+    {
+      "id": "event-student-diego-101",
+      "sequence": 100,
+      "timestamp": "2026-07-20T19:39:15.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_completed",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "payload": {
+        "templateId": "drag-drop",
+        "score": 10,
+        "durationMs": 70000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "encaixe_completo_correto"
+      }
+    },
+    {
+      "id": "event-student-diego-102",
+      "sequence": 101,
+      "timestamp": "2026-07-20T19:39:20.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "encaixe_completo_correto",
+      "flowNodeId": "flow-classification",
+      "activityId": "activity-dragdrop-maintenance",
+      "payload": {
+        "templateId": "drag-drop",
+        "score": 10,
+        "durationMs": 70000
+      }
+    },
+    {
+      "id": "event-student-diego-103",
+      "sequence": 102,
+      "timestamp": "2026-07-20T19:39:30.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_started",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "payload": {
+        "name": "Encerramento da missão",
+        "templateId": "scene",
+        "flowNodeLabel": ""
+      }
+    },
+    {
+      "id": "event-student-diego-104",
+      "sequence": 103,
+      "timestamp": "2026-07-20T19:39:35.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_presented",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "interactionUnitId": "activity-scene-finish-content",
+      "mechanicId": "activity-scene-finish-content-presentation",
+      "payload": {
+        "contentType": "scene",
+        "title": "Mudança pronta para seguir"
+      }
+    },
+    {
+      "id": "event-student-diego-105",
+      "sequence": 104,
+      "timestamp": "2026-07-20T19:39:40.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "interaction_completed",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "interactionUnitId": "activity-scene-finish-content",
+      "mechanicId": "activity-scene-finish-content-progression",
+      "payload": {
+        "correct": true,
+        "attempts": 1,
+        "scoreDelta": 0
+      }
+    },
+    {
+      "id": "event-student-diego-106",
+      "sequence": 105,
+      "timestamp": "2026-07-20T19:39:50.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "activity_completed",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000,
+        "completedUnits": 1,
+        "totalUnits": 1,
+        "flowEventType": "cena_concluida"
+      }
+    },
+    {
+      "id": "event-student-diego-107",
+      "sequence": 106,
+      "timestamp": "2026-07-20T19:39:55.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "cena_concluida",
+      "flowNodeId": "flow-finish",
+      "activityId": "activity-scene-finish",
+      "payload": {
+        "templateId": "scene",
+        "score": 0,
+        "durationMs": 20000
+      }
+    },
+    {
+      "id": "event-student-diego-108",
+      "sequence": 107,
+      "timestamp": "2026-07-20T19:40:05.000Z",
+      "gameId": "software-maintenance-branching",
+      "gameVersion": "1.0.0",
+      "sessionId": "session-student-diego-0",
+      "playerId": "student-diego",
+      "type": "game_completed",
+      "payload": {
+        "score": 78,
+        "completedActivities": 6,
+        "totalActivities": 8
+      }
+    }
+  ],
+  "derivedData": {
+    "learningEvents": [],
+    "evidences": [],
+    "objectiveSummaries": []
+  },
+  "summary": {
+    "score": 78,
+    "completedActivities": 6,
+    "totalActivities": 8,
+    "totalFlowNodes": 8,
+    "completionRate": 1,
+    "correctEvaluations": 8,
+    "totalEvaluations": 10,
+    "accuracy": 0.8,
+    "durationMs": 600000
+  }
+}

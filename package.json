@@ -1,0 +1,27 @@
+{
+  "name": "educational-game-authoring-poc-mixed-activities",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PoC de autoria de jogos educacionais com jogos e cenas reutilizáveis, fluxo visual orientado a eventos, sessões rastreáveis e analytics.",
+  "scripts": {
+    "serve": "node scripts/static-server.mjs",
+    "build:examples": "node scripts/build-example-definitions.mjs",
+    "test": "node --test",
+    "validate:examples": "node scripts/validate-examples.mjs",
+    "validate:schemas": "node scripts/validate-json-schemas.mjs",
+    "demo:runtime": "node scripts/demo-runtime.mjs",
+    "generate:sessions": "node scripts/generate-sample-sessions.mjs",
+    "check:browser-js": "node scripts/check-browser-js.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "vis-network": "10.1.0"
+  },
+  "devDependencies": {
+    "ajv": "8.17.1",
+    "ajv-formats": "3.0.1"
+  }
+}

@@ -1,0 +1,939 @@
+{
+  "schemaVersion": "5.0",
+  "game": {
+    "id": "software-maintenance-branching",
+    "title": "Missão Manutenção de Software",
+    "description": "Experiência ramificada sobre tipos e processo de manutenção de software.",
+    "version": "1.0.0",
+    "language": "pt-BR",
+    "author": {
+      "name": "Exemplo da prova de conceito"
+    },
+    "domain": "Engenharia de Software",
+    "audience": "Estudantes de cursos superiores de Computação"
+  },
+  "transversalConfiguration": {
+    "interactionProfiles": "Leitura em tela, teclado/mouse e ritmo autônomo.",
+    "accessibility": "Navegação por teclado, linguagem direta e feedback textual.",
+    "udl": "Múltiplas formas de representação, ação e engajamento.",
+    "usability": "Instruções curtas e consistência entre as atividades."
+  },
+  "learningObjectives": [
+    {
+      "id": "objective-classify-maintenance",
+      "statement": "Classificar solicitações segundo tipos de manutenção de software.",
+      "verb": "Classificar",
+      "knowledgeObject": "Tipos de manutenção",
+      "successCriteria": [
+        {
+          "metric": "accuracy",
+          "operator": ">=",
+          "value": 0.8,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "id": "objective-order-maintenance-process",
+      "statement": "Ordenar etapas de um processo de mudança controlada.",
+      "verb": "Ordenar",
+      "knowledgeObject": "Processo de manutenção",
+      "successCriteria": [
+        {
+          "metric": "accuracy",
+          "operator": ">=",
+          "value": 0.8,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "id": "objective-associate-maintenance",
+      "statement": "Associar tipos de manutenção às suas finalidades.",
+      "verb": "Associar",
+      "knowledgeObject": "Finalidades da manutenção",
+      "successCriteria": [
+        {
+          "metric": "accuracy",
+          "operator": ">=",
+          "value": 0.8,
+          "unit": "ratio"
+        }
+      ]
+    }
+  ],
+  "experienceFlow": {
+    "startNodeId": "flow-intro",
+    "nodes": [
+      {
+        "id": "flow-intro",
+        "activityId": "activity-scene-intro",
+        "position": {
+          "x": -620,
+          "y": 0
+        }
+      },
+      {
+        "id": "flow-diagnostic",
+        "activityId": "activity-quiz-diagnostic",
+        "position": {
+          "x": -380,
+          "y": 0
+        }
+      },
+      {
+        "id": "flow-sequence-direct",
+        "activityId": "activity-sequencing-change",
+        "label": "Sequência (caminho direto)",
+        "position": {
+          "x": -80,
+          "y": -160
+        }
+      },
+      {
+        "id": "flow-remediation",
+        "activityId": "activity-scene-remediation",
+        "position": {
+          "x": -120,
+          "y": 180
+        }
+      },
+      {
+        "id": "flow-sequence-supported",
+        "activityId": "activity-sequencing-change",
+        "label": "Sequência (após apoio)",
+        "position": {
+          "x": 140,
+          "y": 180
+        }
+      },
+      {
+        "id": "flow-memory",
+        "activityId": "activity-memory-maintenance",
+        "position": {
+          "x": 350,
+          "y": 0
+        }
+      },
+      {
+        "id": "flow-classification",
+        "activityId": "activity-dragdrop-maintenance",
+        "position": {
+          "x": 590,
+          "y": 0
+        }
+      },
+      {
+        "id": "flow-finish",
+        "activityId": "activity-scene-finish",
+        "position": {
+          "x": 820,
+          "y": 0
+        }
+      }
+    ],
+    "transitions": [
+      {
+        "id": "transition-intro-diagnostic",
+        "fromNodeId": "flow-intro",
+        "toNodeId": "flow-diagnostic",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "cena_concluida"
+        }
+      },
+      {
+        "id": "transition-diagnostic-direct",
+        "fromNodeId": "flow-diagnostic",
+        "toNodeId": "flow-sequence-direct",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "quiz_completo_correto"
+        }
+      },
+      {
+        "id": "transition-diagnostic-support",
+        "fromNodeId": "flow-diagnostic",
+        "toNodeId": "flow-remediation",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "quiz_completo_errado"
+        }
+      },
+      {
+        "id": "transition-support-sequence",
+        "fromNodeId": "flow-remediation",
+        "toNodeId": "flow-sequence-supported",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "cena_concluida"
+        }
+      },
+      {
+        "id": "transition-direct-memory-correct",
+        "fromNodeId": "flow-sequence-direct",
+        "toNodeId": "flow-memory",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "sequenciamento_completo_correto"
+        }
+      },
+      {
+        "id": "transition-direct-memory-wrong",
+        "fromNodeId": "flow-sequence-direct",
+        "toNodeId": "flow-memory",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "sequenciamento_completo_errado"
+        }
+      },
+      {
+        "id": "transition-supported-memory-correct",
+        "fromNodeId": "flow-sequence-supported",
+        "toNodeId": "flow-memory",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "sequenciamento_completo_correto"
+        }
+      },
+      {
+        "id": "transition-supported-memory-wrong",
+        "fromNodeId": "flow-sequence-supported",
+        "toNodeId": "flow-memory",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "sequenciamento_completo_errado"
+        }
+      },
+      {
+        "id": "transition-memory-classification",
+        "fromNodeId": "flow-memory",
+        "toNodeId": "flow-classification",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "memoria_completa"
+        }
+      },
+      {
+        "id": "transition-classification-finish-correct",
+        "fromNodeId": "flow-classification",
+        "toNodeId": "flow-finish",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "encaixe_completo_correto"
+        }
+      },
+      {
+        "id": "transition-classification-finish-wrong",
+        "fromNodeId": "flow-classification",
+        "toNodeId": "flow-finish",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "encaixe_completo_errado"
+        }
+      }
+    ]
+  },
+  "activities": [
+    {
+      "id": "activity-scene-intro",
+      "kind": "scene",
+      "templateId": "scene",
+      "name": "Abertura: missão de manutenção",
+      "configuration": {},
+      "interactionUnits": [
+        {
+          "id": "activity-scene-intro-content",
+          "name": "Conteúdo da cena",
+          "type": "scene-content",
+          "content": {
+            "title": "Uma decisão antes da próxima versão",
+            "body": "Você entrou na equipe responsável por um sistema acadêmico em produção. Analise o cenário, escolha a estratégia de manutenção e organize o trabalho sem perder a rastreabilidade das decisões.",
+            "mediaUrl": "",
+            "continueLabel": "Iniciar diagnóstico"
+          },
+          "mechanics": [
+            {
+              "id": "activity-scene-intro-content-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "activity-scene-intro-content-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activity-quiz-diagnostic",
+      "kind": "game",
+      "templateId": "quiz",
+      "name": "Quiz diagnóstico de manutenção",
+      "configuration": {
+        "maximumAttempts": 1,
+        "retryOnIncorrect": false,
+        "correctPoints": 10,
+        "incorrectPoints": 0,
+        "retryPenalty": 2
+      },
+      "interactionUnits": [
+        {
+          "id": "question-corrective",
+          "name": "Classificação de correção",
+          "type": "question",
+          "content": {
+            "prompt": "Um erro impede o cálculo correto da média final. Qual tipo de manutenção é prioritário?",
+            "options": [
+              {
+                "id": "option-corrective",
+                "text": "Corretiva"
+              },
+              {
+                "id": "option-adaptive",
+                "text": "Adaptativa"
+              },
+              {
+                "id": "option-perfective",
+                "text": "Perfectiva"
+              }
+            ],
+            "correctOptionId": "option-corrective",
+            "feedback": {
+              "correct": "Correto: a manutenção corretiva remove uma falha observada.",
+              "incorrect": "Uma falha já observada aponta para manutenção corretiva."
+            }
+          },
+          "mechanics": [
+            {
+              "id": "question-corrective-selection",
+              "role": "selection",
+              "pluginId": "single-selection",
+              "configuration": {}
+            },
+            {
+              "id": "question-corrective-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "question-corrective-attempts",
+              "role": "attempts",
+              "pluginId": "attempt-control",
+              "configuration": {}
+            },
+            {
+              "id": "question-corrective-evaluation",
+              "role": "evaluation",
+              "pluginId": "evaluation",
+              "configuration": {}
+            },
+            {
+              "id": "question-corrective-feedback",
+              "role": "feedback",
+              "pluginId": "feedback",
+              "configuration": {}
+            },
+            {
+              "id": "question-corrective-score",
+              "role": "score",
+              "pluginId": "score",
+              "configuration": {}
+            },
+            {
+              "id": "question-corrective-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        },
+        {
+          "id": "question-adaptive",
+          "name": "Classificação de adaptação",
+          "type": "question",
+          "content": {
+            "prompt": "A instituição adotará um novo provedor de identidade. Qual manutenção responde à mudança de ambiente?",
+            "options": [
+              {
+                "id": "option-adaptive-2",
+                "text": "Adaptativa"
+              },
+              {
+                "id": "option-corrective-2",
+                "text": "Corretiva"
+              },
+              {
+                "id": "option-preventive-2",
+                "text": "Preventiva"
+              }
+            ],
+            "correctOptionId": "option-adaptive-2",
+            "feedback": {
+              "correct": "Correto: a manutenção adaptativa acompanha mudanças externas.",
+              "incorrect": "Considere que o sistema precisa se adaptar a um novo ambiente."
+            }
+          },
+          "mechanics": [
+            {
+              "id": "question-adaptive-selection",
+              "role": "selection",
+              "pluginId": "single-selection",
+              "configuration": {}
+            },
+            {
+              "id": "question-adaptive-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "question-adaptive-attempts",
+              "role": "attempts",
+              "pluginId": "attempt-control",
+              "configuration": {}
+            },
+            {
+              "id": "question-adaptive-evaluation",
+              "role": "evaluation",
+              "pluginId": "evaluation",
+              "configuration": {}
+            },
+            {
+              "id": "question-adaptive-feedback",
+              "role": "feedback",
+              "pluginId": "feedback",
+              "configuration": {}
+            },
+            {
+              "id": "question-adaptive-score",
+              "role": "score",
+              "pluginId": "score",
+              "configuration": {}
+            },
+            {
+              "id": "question-adaptive-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activity-scene-remediation",
+      "kind": "scene",
+      "templateId": "scene",
+      "name": "Apoio: quatro tipos de manutenção",
+      "configuration": {},
+      "interactionUnits": [
+        {
+          "id": "activity-scene-remediation-content",
+          "name": "Conteúdo da cena",
+          "type": "scene-content",
+          "content": {
+            "title": "Pista antes de reorganizar o processo",
+            "body": "Corretiva remove defeitos; adaptativa responde ao ambiente; perfectiva melhora valor ou desempenho; preventiva reduz riscos futuros. Agora use essa distinção para organizar o trabalho.",
+            "mediaUrl": "",
+            "continueLabel": "Tentar o próximo desafio"
+          },
+          "mechanics": [
+            {
+              "id": "activity-scene-remediation-content-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "activity-scene-remediation-content-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activity-sequencing-change",
+      "kind": "game",
+      "templateId": "sequencing",
+      "name": "Sequência da mudança controlada",
+      "configuration": {
+        "maximumAttempts": 2,
+        "retryOnIncorrect": true,
+        "correctPoints": 10,
+        "incorrectPoints": 0,
+        "retryPenalty": 2
+      },
+      "interactionUnits": [
+        {
+          "id": "sequence-change-control",
+          "name": "Sequência da mudança controlada",
+          "type": "sequence",
+          "content": {
+            "prompt": "Organize um fluxo mínimo de manutenção com rastreabilidade.",
+            "items": [
+              {
+                "id": "step-understand",
+                "text": "Compreender e registrar a solicitação"
+              },
+              {
+                "id": "step-impact",
+                "text": "Analisar impacto e riscos"
+              },
+              {
+                "id": "step-implement",
+                "text": "Implementar a alteração"
+              },
+              {
+                "id": "step-test",
+                "text": "Testar e revisar"
+              },
+              {
+                "id": "step-release",
+                "text": "Liberar e documentar a versão"
+              }
+            ],
+            "correctOrder": [
+              "step-understand",
+              "step-impact",
+              "step-implement",
+              "step-test",
+              "step-release"
+            ],
+            "feedback": {
+              "correct": "A sequência está correta.",
+              "incorrect": "A ordem ainda não representa o processo esperado."
+            }
+          },
+          "mechanics": [
+            {
+              "id": "sequence-change-control-reorder",
+              "role": "reorder",
+              "pluginId": "reorder",
+              "configuration": {}
+            },
+            {
+              "id": "sequence-change-control-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "sequence-change-control-attempts",
+              "role": "attempts",
+              "pluginId": "attempt-control",
+              "configuration": {}
+            },
+            {
+              "id": "sequence-change-control-evaluation",
+              "role": "evaluation",
+              "pluginId": "evaluation",
+              "configuration": {}
+            },
+            {
+              "id": "sequence-change-control-feedback",
+              "role": "feedback",
+              "pluginId": "feedback",
+              "configuration": {}
+            },
+            {
+              "id": "sequence-change-control-score",
+              "role": "score",
+              "pluginId": "score",
+              "configuration": {}
+            },
+            {
+              "id": "sequence-change-control-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activity-memory-maintenance",
+      "kind": "game",
+      "templateId": "memory",
+      "name": "Memória: tipo e finalidade",
+      "configuration": {
+        "maximumAttempts": 2,
+        "retryOnIncorrect": true,
+        "correctPoints": 10,
+        "incorrectPoints": 0,
+        "retryPenalty": 2
+      },
+      "interactionUnits": [
+        {
+          "id": "memory-maintenance-types",
+          "name": "Memória: tipo e finalidade",
+          "type": "memory-board",
+          "content": {
+            "instructions": "Associe cada tipo de manutenção à sua finalidade principal.",
+            "pairs": [
+              {
+                "id": "pair-corrective",
+                "left": "Corretiva",
+                "right": "Remover uma falha observada"
+              },
+              {
+                "id": "pair-adaptive",
+                "left": "Adaptativa",
+                "right": "Responder a uma mudança externa"
+              },
+              {
+                "id": "pair-perfective",
+                "left": "Perfectiva",
+                "right": "Aprimorar valor ou desempenho"
+              },
+              {
+                "id": "pair-preventive",
+                "left": "Preventiva",
+                "right": "Reduzir riscos futuros"
+              }
+            ],
+            "feedback": {
+              "correct": "Par encontrado.",
+              "incorrect": "Esses conceitos não formam um par. Observe-os novamente."
+            }
+          },
+          "mechanics": [
+            {
+              "id": "memory-maintenance-types-reveal",
+              "role": "reveal",
+              "pluginId": "pair-reveal",
+              "configuration": {}
+            },
+            {
+              "id": "memory-maintenance-types-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "memory-maintenance-types-attempts",
+              "role": "attempts",
+              "pluginId": "attempt-control",
+              "configuration": {}
+            },
+            {
+              "id": "memory-maintenance-types-evaluation",
+              "role": "evaluation",
+              "pluginId": "evaluation",
+              "configuration": {}
+            },
+            {
+              "id": "memory-maintenance-types-feedback",
+              "role": "feedback",
+              "pluginId": "feedback",
+              "configuration": {}
+            },
+            {
+              "id": "memory-maintenance-types-score",
+              "role": "score",
+              "pluginId": "score",
+              "configuration": {}
+            },
+            {
+              "id": "memory-maintenance-types-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activity-dragdrop-maintenance",
+      "kind": "game",
+      "templateId": "drag-drop",
+      "name": "Classificação de solicitações",
+      "configuration": {
+        "maximumAttempts": 2,
+        "retryOnIncorrect": true,
+        "correctPoints": 10,
+        "incorrectPoints": 0,
+        "retryPenalty": 2
+      },
+      "interactionUnits": [
+        {
+          "id": "placement-maintenance-cases",
+          "name": "Classificação de solicitações",
+          "type": "placement",
+          "content": {
+            "prompt": "Leve cada solicitação para o tipo de manutenção mais adequado.",
+            "zones": [
+              {
+                "id": "zone-corrective",
+                "label": "Corretiva"
+              },
+              {
+                "id": "zone-adaptive",
+                "label": "Adaptativa"
+              },
+              {
+                "id": "zone-perfective",
+                "label": "Perfectiva"
+              },
+              {
+                "id": "zone-preventive",
+                "label": "Preventiva"
+              }
+            ],
+            "items": [
+              {
+                "id": "case-bug",
+                "text": "Corrigir cálculo incorreto"
+              },
+              {
+                "id": "case-api",
+                "text": "Migrar para nova API"
+              },
+              {
+                "id": "case-speed",
+                "text": "Reduzir tempo de resposta"
+              },
+              {
+                "id": "case-refactor",
+                "text": "Eliminar duplicação arriscada"
+              }
+            ],
+            "expectedPlacements": {
+              "case-bug": "zone-corrective",
+              "case-api": "zone-adaptive",
+              "case-speed": "zone-perfective",
+              "case-refactor": "zone-preventive"
+            },
+            "feedback": {
+              "correct": "Classificação correta.",
+              "incorrect": "Revise o propósito de cada categoria."
+            }
+          },
+          "mechanics": [
+            {
+              "id": "placement-maintenance-cases-placement",
+              "role": "placement",
+              "pluginId": "drag-and-drop",
+              "configuration": {}
+            },
+            {
+              "id": "placement-maintenance-cases-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "placement-maintenance-cases-attempts",
+              "role": "attempts",
+              "pluginId": "attempt-control",
+              "configuration": {}
+            },
+            {
+              "id": "placement-maintenance-cases-evaluation",
+              "role": "evaluation",
+              "pluginId": "evaluation",
+              "configuration": {}
+            },
+            {
+              "id": "placement-maintenance-cases-feedback",
+              "role": "feedback",
+              "pluginId": "feedback",
+              "configuration": {}
+            },
+            {
+              "id": "placement-maintenance-cases-score",
+              "role": "score",
+              "pluginId": "score",
+              "configuration": {}
+            },
+            {
+              "id": "placement-maintenance-cases-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activity-scene-finish",
+      "kind": "scene",
+      "templateId": "scene",
+      "name": "Encerramento da missão",
+      "configuration": {},
+      "interactionUnits": [
+        {
+          "id": "activity-scene-finish-content",
+          "name": "Conteúdo da cena",
+          "type": "scene-content",
+          "content": {
+            "title": "Mudança pronta para seguir",
+            "body": "Você percorreu diagnóstico, processo, associação e classificação. O traço da sessão preservou os eventos que podem ser relacionados aos objetivos e transformados em evidências.",
+            "mediaUrl": "",
+            "continueLabel": "Concluir experiência"
+          },
+          "mechanics": [
+            {
+              "id": "activity-scene-finish-content-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "activity-scene-finish-content-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learningEventDefinitions": [
+    {
+      "id": "learning-definition-question-corrective",
+      "objectiveId": "objective-classify-maintenance",
+      "source": {
+        "activityId": "activity-quiz-diagnostic",
+        "interactionUnitId": "question-corrective",
+        "mechanicId": "question-corrective-evaluation",
+        "eventType": "evaluation_completed"
+      },
+      "eventFilter": {},
+      "weight": 1,
+      "evidenceRuleId": "evidence-rule-question-corrective"
+    },
+    {
+      "id": "learning-definition-question-adaptive",
+      "objectiveId": "objective-classify-maintenance",
+      "source": {
+        "activityId": "activity-quiz-diagnostic",
+        "interactionUnitId": "question-adaptive",
+        "mechanicId": "question-adaptive-evaluation",
+        "eventType": "evaluation_completed"
+      },
+      "eventFilter": {},
+      "weight": 1,
+      "evidenceRuleId": "evidence-rule-question-adaptive"
+    },
+    {
+      "id": "learning-definition-sequence-change-control",
+      "objectiveId": "objective-order-maintenance-process",
+      "source": {
+        "activityId": "activity-sequencing-change",
+        "interactionUnitId": "sequence-change-control",
+        "mechanicId": "sequence-change-control-evaluation",
+        "eventType": "evaluation_completed"
+      },
+      "eventFilter": {},
+      "weight": 1,
+      "evidenceRuleId": "evidence-rule-sequence-change-control"
+    },
+    {
+      "id": "learning-definition-memory-maintenance-types",
+      "objectiveId": "objective-associate-maintenance",
+      "source": {
+        "activityId": "activity-memory-maintenance",
+        "interactionUnitId": "memory-maintenance-types",
+        "mechanicId": "memory-maintenance-types-evaluation",
+        "eventType": "evaluation_completed"
+      },
+      "eventFilter": {},
+      "weight": 1,
+      "evidenceRuleId": "evidence-rule-memory-maintenance-types"
+    },
+    {
+      "id": "learning-definition-placement-maintenance-cases",
+      "objectiveId": "objective-classify-maintenance",
+      "source": {
+        "activityId": "activity-dragdrop-maintenance",
+        "interactionUnitId": "placement-maintenance-cases",
+        "mechanicId": "placement-maintenance-cases-evaluation",
+        "eventType": "evaluation_completed"
+      },
+      "eventFilter": {},
+      "weight": 1,
+      "evidenceRuleId": "evidence-rule-placement-maintenance-cases"
+    }
+  ],
+  "evidenceRules": [
+    {
+      "id": "evidence-rule-question-corrective",
+      "learningEventDefinitionId": "learning-definition-question-corrective",
+      "objectiveId": "objective-classify-maintenance",
+      "strategyId": "accuracy",
+      "parameters": {
+        "minimum": 0.8,
+        "attemptPolicy": "first"
+      },
+      "enabled": true
+    },
+    {
+      "id": "evidence-rule-question-adaptive",
+      "learningEventDefinitionId": "learning-definition-question-adaptive",
+      "objectiveId": "objective-classify-maintenance",
+      "strategyId": "accuracy",
+      "parameters": {
+        "minimum": 0.8,
+        "attemptPolicy": "first"
+      },
+      "enabled": true
+    },
+    {
+      "id": "evidence-rule-sequence-change-control",
+      "learningEventDefinitionId": "learning-definition-sequence-change-control",
+      "objectiveId": "objective-order-maintenance-process",
+      "strategyId": "accuracy",
+      "parameters": {
+        "minimum": 0.8,
+        "attemptPolicy": "first"
+      },
+      "enabled": true
+    },
+    {
+      "id": "evidence-rule-memory-maintenance-types",
+      "learningEventDefinitionId": "learning-definition-memory-maintenance-types",
+      "objectiveId": "objective-associate-maintenance",
+      "strategyId": "accuracy",
+      "parameters": {
+        "minimum": 0.8,
+        "attemptPolicy": "first"
+      },
+      "enabled": true
+    },
+    {
+      "id": "evidence-rule-placement-maintenance-cases",
+      "learningEventDefinitionId": "learning-definition-placement-maintenance-cases",
+      "objectiveId": "objective-classify-maintenance",
+      "strategyId": "accuracy",
+      "parameters": {
+        "minimum": 0.8,
+        "attemptPolicy": "first"
+      },
+      "enabled": true
+    }
+  ],
+  "analyticsConfiguration": {
+    "groupBy": [
+      "player",
+      "group",
+      "objective",
+      "activity",
+      "interactionUnit",
+      "flowNode"
+    ],
+    "preserveFullEventLog": true
+  }
+}

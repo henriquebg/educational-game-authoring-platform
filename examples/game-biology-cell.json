@@ -1,0 +1,826 @@
+{
+  "schemaVersion": "5.0",
+  "game": {
+    "id": "cell-biology-branching",
+    "title": "Laboratório da Célula",
+    "description": "Experiência ramificada sobre organelas e síntese de proteínas.",
+    "version": "1.0.0",
+    "language": "pt-BR",
+    "author": {
+      "name": "Exemplo da prova de conceito"
+    },
+    "domain": "Biologia celular",
+    "audience": "Estudantes do Ensino Médio"
+  },
+  "transversalConfiguration": {
+    "interactionProfiles": "Leitura em tela, teclado/mouse e ritmo autônomo.",
+    "accessibility": "Navegação por teclado, linguagem direta e feedback textual.",
+    "udl": "Múltiplas formas de representação, ação e engajamento.",
+    "usability": "Instruções curtas e consistência entre as atividades."
+  },
+  "learningObjectives": [
+    {
+      "id": "bio-objective-identify",
+      "statement": "Identificar organelas celulares a partir de suas funções.",
+      "verb": "Identificar",
+      "knowledgeObject": "Organelas celulares",
+      "successCriteria": [
+        {
+          "metric": "accuracy",
+          "operator": ">=",
+          "value": 0.8,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "id": "bio-objective-associate",
+      "statement": "Associar estruturas celulares aos processos que realizam.",
+      "verb": "Associar",
+      "knowledgeObject": "Estruturas e processos celulares",
+      "successCriteria": [
+        {
+          "metric": "accuracy",
+          "operator": ">=",
+          "value": 0.8,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "id": "bio-objective-sequence",
+      "statement": "Ordenar etapas da produção de uma proteína secretada.",
+      "verb": "Ordenar",
+      "knowledgeObject": "Síntese e secreção de proteínas",
+      "successCriteria": [
+        {
+          "metric": "accuracy",
+          "operator": ">=",
+          "value": 0.8,
+          "unit": "ratio"
+        }
+      ]
+    }
+  ],
+  "experienceFlow": {
+    "startNodeId": "bio-flow-intro",
+    "nodes": [
+      {
+        "id": "bio-flow-intro",
+        "activityId": "bio-scene-intro",
+        "position": {
+          "x": -600,
+          "y": 0
+        }
+      },
+      {
+        "id": "bio-flow-diagnostic",
+        "activityId": "bio-quiz-diagnostic",
+        "position": {
+          "x": -350,
+          "y": 0
+        }
+      },
+      {
+        "id": "bio-flow-memory-direct",
+        "activityId": "bio-memory-organelles",
+        "label": "Organelas (caminho direto)",
+        "position": {
+          "x": -40,
+          "y": -150
+        }
+      },
+      {
+        "id": "bio-flow-review",
+        "activityId": "bio-scene-review",
+        "position": {
+          "x": -90,
+          "y": 180
+        }
+      },
+      {
+        "id": "bio-flow-memory-supported",
+        "activityId": "bio-memory-organelles",
+        "label": "Organelas (após revisão)",
+        "position": {
+          "x": 180,
+          "y": 180
+        }
+      },
+      {
+        "id": "bio-flow-functions",
+        "activityId": "bio-dragdrop-functions",
+        "position": {
+          "x": 370,
+          "y": 0
+        }
+      },
+      {
+        "id": "bio-flow-protein",
+        "activityId": "bio-sequencing-protein",
+        "position": {
+          "x": 620,
+          "y": 0
+        }
+      },
+      {
+        "id": "bio-flow-finish",
+        "activityId": "bio-scene-finish",
+        "position": {
+          "x": 860,
+          "y": 0
+        }
+      }
+    ],
+    "transitions": [
+      {
+        "id": "bio-transition-intro-diagnostic",
+        "fromNodeId": "bio-flow-intro",
+        "toNodeId": "bio-flow-diagnostic",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "cena_concluida"
+        }
+      },
+      {
+        "id": "bio-transition-diagnostic-direct",
+        "fromNodeId": "bio-flow-diagnostic",
+        "toNodeId": "bio-flow-memory-direct",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "quiz_completo_correto"
+        }
+      },
+      {
+        "id": "bio-transition-diagnostic-review",
+        "fromNodeId": "bio-flow-diagnostic",
+        "toNodeId": "bio-flow-review",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "quiz_completo_errado"
+        }
+      },
+      {
+        "id": "bio-transition-review-memory",
+        "fromNodeId": "bio-flow-review",
+        "toNodeId": "bio-flow-memory-supported",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "cena_concluida"
+        }
+      },
+      {
+        "id": "bio-transition-direct-functions",
+        "fromNodeId": "bio-flow-memory-direct",
+        "toNodeId": "bio-flow-functions",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "memoria_completa"
+        }
+      },
+      {
+        "id": "bio-transition-supported-functions",
+        "fromNodeId": "bio-flow-memory-supported",
+        "toNodeId": "bio-flow-functions",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "memoria_completa"
+        }
+      },
+      {
+        "id": "bio-transition-functions-protein-correct",
+        "fromNodeId": "bio-flow-functions",
+        "toNodeId": "bio-flow-protein",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "encaixe_completo_correto"
+        }
+      },
+      {
+        "id": "bio-transition-functions-protein-wrong",
+        "fromNodeId": "bio-flow-functions",
+        "toNodeId": "bio-flow-protein",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "encaixe_completo_errado"
+        }
+      },
+      {
+        "id": "bio-transition-protein-finish-correct",
+        "fromNodeId": "bio-flow-protein",
+        "toNodeId": "bio-flow-finish",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "sequenciamento_completo_correto"
+        }
+      },
+      {
+        "id": "bio-transition-protein-finish-wrong",
+        "fromNodeId": "bio-flow-protein",
+        "toNodeId": "bio-flow-finish",
+        "trigger": {
+          "type": "gameplay_event",
+          "eventType": "sequenciamento_completo_errado"
+        }
+      }
+    ]
+  },
+  "activities": [
+    {
+      "id": "bio-scene-intro",
+      "kind": "scene",
+      "templateId": "scene",
+      "name": "Entrada no laboratório celular",
+      "configuration": {},
+      "interactionUnits": [
+        {
+          "id": "bio-scene-intro-content",
+          "name": "Conteúdo da cena",
+          "type": "scene-content",
+          "content": {
+            "title": "Uma viagem pela célula eucariótica",
+            "body": "Você observará estruturas celulares, suas funções e a trajetória de produção de uma proteína. O diagnóstico inicial define se uma breve revisão aparecerá no caminho.",
+            "mediaUrl": "",
+            "continueLabel": "Entrar no laboratório"
+          },
+          "mechanics": [
+            {
+              "id": "bio-scene-intro-content-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-scene-intro-content-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-quiz-diagnostic",
+      "kind": "game",
+      "templateId": "quiz",
+      "name": "Quiz diagnóstico de biologia celular",
+      "configuration": {
+        "maximumAttempts": 1,
+        "retryOnIncorrect": false,
+        "correctPoints": 10,
+        "incorrectPoints": 0,
+        "retryPenalty": 2
+      },
+      "interactionUnits": [
+        {
+          "id": "bio-question-mitochondria",
+          "name": "Função da mitocôndria",
+          "type": "question",
+          "content": {
+            "prompt": "Qual organela está diretamente relacionada à maior parte da produção de ATP em células eucarióticas?",
+            "options": [
+              {
+                "id": "bio-option-mito",
+                "text": "Mitocôndria"
+              },
+              {
+                "id": "bio-option-lysosome",
+                "text": "Lisossomo"
+              },
+              {
+                "id": "bio-option-golgi",
+                "text": "Complexo golgiense"
+              }
+            ],
+            "correctOptionId": "bio-option-mito",
+            "feedback": {
+              "correct": "Correto: a respiração celular aeróbia ocorre principalmente nas mitocôndrias.",
+              "incorrect": "Procure a organela associada à respiração celular aeróbia."
+            }
+          },
+          "mechanics": [
+            {
+              "id": "bio-question-mitochondria-selection",
+              "role": "selection",
+              "pluginId": "single-selection",
+              "configuration": {}
+            },
+            {
+              "id": "bio-question-mitochondria-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-question-mitochondria-attempts",
+              "role": "attempts",
+              "pluginId": "attempt-control",
+              "configuration": {}
+            },
+            {
+              "id": "bio-question-mitochondria-evaluation",
+              "role": "evaluation",
+              "pluginId": "evaluation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-question-mitochondria-feedback",
+              "role": "feedback",
+              "pluginId": "feedback",
+              "configuration": {}
+            },
+            {
+              "id": "bio-question-mitochondria-score",
+              "role": "score",
+              "pluginId": "score",
+              "configuration": {}
+            },
+            {
+              "id": "bio-question-mitochondria-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-scene-review",
+      "kind": "scene",
+      "templateId": "scene",
+      "name": "Revisão guiada de organelas",
+      "configuration": {},
+      "interactionUnits": [
+        {
+          "id": "bio-scene-review-content",
+          "name": "Conteúdo da cena",
+          "type": "scene-content",
+          "content": {
+            "title": "Mapa rápido das organelas",
+            "body": "Mitocôndrias participam da produção de ATP; ribossomos sintetizam proteínas; o complexo golgiense modifica e direciona moléculas; lisossomos atuam na digestão intracelular.",
+            "mediaUrl": "",
+            "continueLabel": "Aplicar a revisão"
+          },
+          "mechanics": [
+            {
+              "id": "bio-scene-review-content-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-scene-review-content-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-memory-organelles",
+      "kind": "game",
+      "templateId": "memory",
+      "name": "Memória: organelas e funções",
+      "configuration": {
+        "maximumAttempts": 2,
+        "retryOnIncorrect": true,
+        "correctPoints": 10,
+        "incorrectPoints": 0,
+        "retryPenalty": 2
+      },
+      "interactionUnits": [
+        {
+          "id": "bio-memory-board",
+          "name": "Memória: organelas e funções",
+          "type": "memory-board",
+          "content": {
+            "instructions": "Encontre os pares entre cada organela e sua função predominante.",
+            "pairs": [
+              {
+                "id": "bio-pair-mito",
+                "left": "Mitocôndria",
+                "right": "Produção de ATP"
+              },
+              {
+                "id": "bio-pair-ribosome",
+                "left": "Ribossomo",
+                "right": "Síntese de proteínas"
+              },
+              {
+                "id": "bio-pair-golgi",
+                "left": "Complexo golgiense",
+                "right": "Modificação e distribuição"
+              },
+              {
+                "id": "bio-pair-lysosome",
+                "left": "Lisossomo",
+                "right": "Digestão intracelular"
+              }
+            ],
+            "feedback": {
+              "correct": "Par encontrado.",
+              "incorrect": "Esses conceitos não formam um par. Observe-os novamente."
+            }
+          },
+          "mechanics": [
+            {
+              "id": "bio-memory-board-reveal",
+              "role": "reveal",
+              "pluginId": "pair-reveal",
+              "configuration": {}
+            },
+            {
+              "id": "bio-memory-board-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-memory-board-attempts",
+              "role": "attempts",
+              "pluginId": "attempt-control",
+              "configuration": {}
+            },
+            {
+              "id": "bio-memory-board-evaluation",
+              "role": "evaluation",
+              "pluginId": "evaluation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-memory-board-feedback",
+              "role": "feedback",
+              "pluginId": "feedback",
+              "configuration": {}
+            },
+            {
+              "id": "bio-memory-board-score",
+              "role": "score",
+              "pluginId": "score",
+              "configuration": {}
+            },
+            {
+              "id": "bio-memory-board-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-dragdrop-functions",
+      "kind": "game",
+      "templateId": "drag-drop",
+      "name": "Classificação de processos celulares",
+      "configuration": {
+        "maximumAttempts": 2,
+        "retryOnIncorrect": true,
+        "correctPoints": 10,
+        "incorrectPoints": 0,
+        "retryPenalty": 2
+      },
+      "interactionUnits": [
+        {
+          "id": "bio-placement-processes",
+          "name": "Classificação de processos celulares",
+          "type": "placement",
+          "content": {
+            "prompt": "Associe cada processo ao compartimento celular mais diretamente envolvido.",
+            "zones": [
+              {
+                "id": "bio-zone-nucleus",
+                "label": "Núcleo"
+              },
+              {
+                "id": "bio-zone-ribosome",
+                "label": "Ribossomo"
+              },
+              {
+                "id": "bio-zone-golgi",
+                "label": "Complexo golgiense"
+              }
+            ],
+            "items": [
+              {
+                "id": "bio-item-transcription",
+                "text": "Transcrição de DNA em RNA"
+              },
+              {
+                "id": "bio-item-translation",
+                "text": "Tradução de RNA em proteína"
+              },
+              {
+                "id": "bio-item-packaging",
+                "text": "Modificação e empacotamento"
+              }
+            ],
+            "expectedPlacements": {
+              "bio-item-transcription": "bio-zone-nucleus",
+              "bio-item-translation": "bio-zone-ribosome",
+              "bio-item-packaging": "bio-zone-golgi"
+            },
+            "feedback": {
+              "correct": "Classificação correta.",
+              "incorrect": "Revise o propósito de cada categoria."
+            }
+          },
+          "mechanics": [
+            {
+              "id": "bio-placement-processes-placement",
+              "role": "placement",
+              "pluginId": "drag-and-drop",
+              "configuration": {}
+            },
+            {
+              "id": "bio-placement-processes-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-placement-processes-attempts",
+              "role": "attempts",
+              "pluginId": "attempt-control",
+              "configuration": {}
+            },
+            {
+              "id": "bio-placement-processes-evaluation",
+              "role": "evaluation",
+              "pluginId": "evaluation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-placement-processes-feedback",
+              "role": "feedback",
+              "pluginId": "feedback",
+              "configuration": {}
+            },
+            {
+              "id": "bio-placement-processes-score",
+              "role": "score",
+              "pluginId": "score",
+              "configuration": {}
+            },
+            {
+              "id": "bio-placement-processes-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-sequencing-protein",
+      "kind": "game",
+      "templateId": "sequencing",
+      "name": "Trajetória de uma proteína secretada",
+      "configuration": {
+        "maximumAttempts": 2,
+        "retryOnIncorrect": true,
+        "correctPoints": 10,
+        "incorrectPoints": 0,
+        "retryPenalty": 2
+      },
+      "interactionUnits": [
+        {
+          "id": "bio-sequence-protein",
+          "name": "Trajetória de uma proteína secretada",
+          "type": "sequence",
+          "content": {
+            "prompt": "Ordene o caminho simplificado de produção e secreção de uma proteína.",
+            "items": [
+              {
+                "id": "bio-step-transcription",
+                "text": "Transcrição no núcleo"
+              },
+              {
+                "id": "bio-step-ribosome",
+                "text": "Tradução em ribossomos do retículo endoplasmático"
+              },
+              {
+                "id": "bio-step-er",
+                "text": "Dobramento e transporte pelo retículo"
+              },
+              {
+                "id": "bio-step-golgi",
+                "text": "Modificação no complexo golgiense"
+              },
+              {
+                "id": "bio-step-vesicle",
+                "text": "Secreção por vesículas"
+              }
+            ],
+            "correctOrder": [
+              "bio-step-transcription",
+              "bio-step-ribosome",
+              "bio-step-er",
+              "bio-step-golgi",
+              "bio-step-vesicle"
+            ],
+            "feedback": {
+              "correct": "A sequência está correta.",
+              "incorrect": "A ordem ainda não representa o processo esperado."
+            }
+          },
+          "mechanics": [
+            {
+              "id": "bio-sequence-protein-reorder",
+              "role": "reorder",
+              "pluginId": "reorder",
+              "configuration": {}
+            },
+            {
+              "id": "bio-sequence-protein-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-sequence-protein-attempts",
+              "role": "attempts",
+              "pluginId": "attempt-control",
+              "configuration": {}
+            },
+            {
+              "id": "bio-sequence-protein-evaluation",
+              "role": "evaluation",
+              "pluginId": "evaluation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-sequence-protein-feedback",
+              "role": "feedback",
+              "pluginId": "feedback",
+              "configuration": {}
+            },
+            {
+              "id": "bio-sequence-protein-score",
+              "role": "score",
+              "pluginId": "score",
+              "configuration": {}
+            },
+            {
+              "id": "bio-sequence-protein-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-scene-finish",
+      "kind": "scene",
+      "templateId": "scene",
+      "name": "Síntese da investigação",
+      "configuration": {},
+      "interactionUnits": [
+        {
+          "id": "bio-scene-finish-content",
+          "name": "Conteúdo da cena",
+          "type": "scene-content",
+          "content": {
+            "title": "A célula como sistema integrado",
+            "body": "As estruturas celulares operam de forma coordenada. Os eventos registrados durante a experiência permitem analisar não apenas o resultado final, mas as interações que sustentam evidências para cada objetivo.",
+            "mediaUrl": "",
+            "continueLabel": "Concluir investigação"
+          },
+          "mechanics": [
+            {
+              "id": "bio-scene-finish-content-presentation",
+              "role": "presentation",
+              "pluginId": "content-presentation",
+              "configuration": {}
+            },
+            {
+              "id": "bio-scene-finish-content-progression",
+              "role": "progression",
+              "pluginId": "progression",
+              "configuration": {}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "learningEventDefinitions": [
+    {
+      "id": "learning-definition-bio-question-mitochondria",
+      "objectiveId": "bio-objective-identify",
+      "source": {
+        "activityId": "bio-quiz-diagnostic",
+        "interactionUnitId": "bio-question-mitochondria",
+        "mechanicId": "bio-question-mitochondria-evaluation",
+        "eventType": "evaluation_completed"
+      },
+      "eventFilter": {},
+      "weight": 1,
+      "evidenceRuleId": "evidence-rule-bio-question-mitochondria"
+    },
+    {
+      "id": "learning-definition-bio-memory-board",
+      "objectiveId": "bio-objective-associate",
+      "source": {
+        "activityId": "bio-memory-organelles",
+        "interactionUnitId": "bio-memory-board",
+        "mechanicId": "bio-memory-board-evaluation",
+        "eventType": "evaluation_completed"
+      },
+      "eventFilter": {},
+      "weight": 1,
+      "evidenceRuleId": "evidence-rule-bio-memory-board"
+    },
+    {
+      "id": "learning-definition-bio-placement-processes",
+      "objectiveId": "bio-objective-associate",
+      "source": {
+        "activityId": "bio-dragdrop-functions",
+        "interactionUnitId": "bio-placement-processes",
+        "mechanicId": "bio-placement-processes-evaluation",
+        "eventType": "evaluation_completed"
+      },
+      "eventFilter": {},
+      "weight": 1,
+      "evidenceRuleId": "evidence-rule-bio-placement-processes"
+    },
+    {
+      "id": "learning-definition-bio-sequence-protein",
+      "objectiveId": "bio-objective-sequence",
+      "source": {
+        "activityId": "bio-sequencing-protein",
+        "interactionUnitId": "bio-sequence-protein",
+        "mechanicId": "bio-sequence-protein-evaluation",
+        "eventType": "evaluation_completed"
+      },
+      "eventFilter": {},
+      "weight": 1,
+      "evidenceRuleId": "evidence-rule-bio-sequence-protein"
+    }
+  ],
+  "evidenceRules": [
+    {
+      "id": "evidence-rule-bio-question-mitochondria",
+      "learningEventDefinitionId": "learning-definition-bio-question-mitochondria",
+      "objectiveId": "bio-objective-identify",
+      "strategyId": "accuracy",
+      "parameters": {
+        "minimum": 0.8,
+        "attemptPolicy": "first"
+      },
+      "enabled": true
+    },
+    {
+      "id": "evidence-rule-bio-memory-board",
+      "learningEventDefinitionId": "learning-definition-bio-memory-board",
+      "objectiveId": "bio-objective-associate",
+      "strategyId": "accuracy",
+      "parameters": {
+        "minimum": 0.8,
+        "attemptPolicy": "first"
+      },
+      "enabled": true
+    },
+    {
+      "id": "evidence-rule-bio-placement-processes",
+      "learningEventDefinitionId": "learning-definition-bio-placement-processes",
+      "objectiveId": "bio-objective-associate",
+      "strategyId": "accuracy",
+      "parameters": {
+        "minimum": 0.8,
+        "attemptPolicy": "first"
+      },
+      "enabled": true
+    },
+    {
+      "id": "evidence-rule-bio-sequence-protein",
+      "learningEventDefinitionId": "learning-definition-bio-sequence-protein",
+      "objectiveId": "bio-objective-sequence",
+      "strategyId": "accuracy",
+      "parameters": {
+        "minimum": 0.8,
+        "attemptPolicy": "first"
+      },
+      "enabled": true
+    }
+  ],
+  "analyticsConfiguration": {
+    "groupBy": [
+      "player",
+      "group",
+      "objective",
+      "activity",
+      "interactionUnit",
+      "flowNode"
+    ],
+    "preserveFullEventLog": true
+  }
+}
