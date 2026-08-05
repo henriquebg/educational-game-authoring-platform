@@ -1,7 +1,6 @@
-# Plataforma de Autoria de Jogos Educacionais — PoC 5.0
+# Plataforma de Autoria de Jogos Educacionais
 
-Implementação de referência do modelo conceitual proposto na qualificação. A
-PoC demonstra autoria sem código, execução e analytics de experiências
+Esta prova de conceito demonstra autoria sem código, execução e analytics de experiências
 educacionais compostas por jogos e cenas reutilizáveis, conectados por eventos
 em um fluxo visual ramificado.
 
@@ -19,15 +18,6 @@ operacionalizar as principais relações do modelo:
 ## Execução
 
 É necessário Node.js 20 ou superior.
-
-No PowerShell:
-
-```powershell
-npm.cmd install
-npm.cmd run serve
-```
-
-No Linux ou macOS:
 
 ```bash
 npm install
